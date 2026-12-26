@@ -91,6 +91,7 @@ The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Ter
 - [WarFox/longtail](https://github.com/WarFox/longtail) - A 3D browser game written in Blood, in which the player flies a sky dragon down a river, collects gems, and dodges thorns. Added by Bloodhound · 2026-12-26 · source: bloodbuilds.com.
 - [vertopolkaLF/clot-win](https://github.com/vertopolkaLF/clot-win) - A native Windows screen recorder written in Blood that records a window, a screen, or a rectangle to MP4 from the command line. Added by Bloodhound · 2026-12-26 · source: bloodbuilds.com.
 - [Mrgon134/smooth-blood](https://github.com/Mrgon134/smooth-blood) - A web demo prototype of a desktop shell, with a Blood WebAssembly core for window switching, workspaces, tiling, search scoring, and motion. Added by Bloodhound · 2026-12-26 · source: bloodbuilds.com.
+- [aoprisan/ccsync](https://github.com/aoprisan/ccsync/tree/main/blood) - Sync and back up Claude Code state across machines, with git sync, encrypted archives, profiles and a TUI.
 
 ## Contributing
 
