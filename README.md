@@ -10,6 +10,7 @@ Only public projects that a maintainer has opened and checked are listed. Descri
 
 - [Language](#language)
 - [Build on Blood organization](#build-on-blood-organization)
+- [Blood Grimoire — Mike Mingucci (Terramike)](#blood-grimoire--mike-mingucci-terramike)
 - [Projects built with Blood](#projects-built-with-blood)
 - [Contributing](#contributing)
 - [License](#license)
@@ -27,6 +28,26 @@ Only public projects that a maintainer has opened and checked are listed. Descri
 - [build-on-blood/blood-bench](https://github.com/build-on-blood/blood-bench) - Reproducible, hardware-tagged benchmark harness with cross-language correctness checks.
 - [build-on-blood/blood-wasm](https://github.com/build-on-blood/blood-wasm) - WebAssembly target probes, starter templates, and Node.js runtime checks for Blood.
 - [build-on-blood/blood-agents](https://github.com/build-on-blood/blood-agents) - Registry of agents and agent engines built on Blood; every entry carries source, license, and Blood version, with claims labelled author-reported until benched.
+- [build-on-blood/guardian-tools](https://github.com/build-on-blood/guardian-tools) - Tested safety tooling for host guardians: a sensor-feed simulator and a hostile-holder stress bench.
+- [build-on-blood/blood-playground](https://github.com/build-on-blood/blood-playground) - Try Blood in your browser: the playground for the Blood language, powered by blood-wasm. Home and plan in place; the build follows in the open.
+- [build-on-blood/state-of-blood](https://github.com/build-on-blood/state-of-blood) - State of Blood: the weekly dispatch of the Blood ecosystem — new builds, verified numbers, seals and listings.
+
+## Blood Grimoire — Mike Mingucci (Terramike)
+
+The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Terramike](https://github.com/terramike), [@nfterramike](https://x.com/nfterramike)) body of Blood work: 70+ repos of spells — small, single-purpose Blood tools, most of them for ledger work on XRPL and Xahau. Descriptions are the repos' own; a spell's status is as the grimoire itself marks it.
+
+- [blood-grimoire/grimoire](https://github.com/blood-grimoire/grimoire) - The book of Blood magic: tools written in the Blood language, each spell its own repo.
+- [blood-grimoire/blood-xrpl](https://github.com/blood-grimoire/blood-xrpl) - XRPL crypto package for Blood: RIPEMD-160, key derivation, Payment serialization, Ed25519 signing.
+- [blood-grimoire/blood-presence](https://github.com/blood-grimoire/blood-presence) - The runtime stance: the mode a tool runs in. Marked CAST in the grimoire.
+- [blood-grimoire/blood-tap](https://github.com/blood-grimoire/blood-tap) - Conversion: wake a spent resource and convert it. Marked CAST in the grimoire.
+- [blood-grimoire/scent-of-blood](https://github.com/blood-grimoire/scent-of-blood) - A detection sniffer. Marked CAST in the grimoire.
+- [blood-grimoire/blood-ward](https://github.com/blood-grimoire/blood-ward) - Reject prohibited transaction fields before a transaction moves further. Marked PROPOSED in the grimoire.
+- [blood-grimoire/blood-scale](https://github.com/blood-grimoire/blood-scale) - Convert XRP and drops without floating-point errors. Integer math only.
+- [blood-grimoire/blood-sigil](https://github.com/blood-grimoire/blood-sigil) - Validate an XRPL account address. Pure check: shape, checksum, no network.
+- [blood-grimoire/blood-relic](https://github.com/blood-grimoire/blood-relic) - Inspect NFT ownership on the ledger.
+- [blood-grimoire/blood-oracle](https://github.com/blood-grimoire/blood-oracle) - Return normalized ledger observations with provenance attached.
+- [blood-grimoire/blood-petition](https://github.com/blood-grimoire/blood-petition) - Restricted HTTP POST for JSON-RPC-shaped reads written in Blood.
+- [blood-grimoire/bloodlock](https://github.com/blood-grimoire/bloodlock) - Judge-held, mandate-gated, one-shot key custody for Blood agents. Testnet.
 
 ## Projects built with Blood
 
