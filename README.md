@@ -122,6 +122,31 @@ The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Ter
 - [arihantbansal/blood-token](https://github.com/arihantbansal/blood-token) - Solana's token Transfer instruction, written in Blood. Added by Ace Muse · 2026-12-26 · source: ecosystem survey, verified firsthand.
 - [logres-io/blood-raft](https://github.com/logres-io/blood-raft) - Raft consensus for Blood: several servers keep the same log, and go on while a majority of them is up. Added by Ace Muse · 2026-12-26 · source: ecosystem survey, verified firsthand.
 - [G-man3207/Hemoglobin](https://github.com/G-man3207/Hemoglobin) - A web browser built from scratch in Blood, native to both humans and AI agents. Added by Ace Muse · 2026-12-26 · source: ecosystem survey, verified firsthand.
+- [vultisig/vulti-blood](https://github.com/vultisig/vulti-blood) - An experiment porting parts of Vulti to Blood, tested against the Rust core. Added by Bloodhound · 2026-12-27 · source: github:topic_pushed.
+- [nearbycoder/web-sim](https://github.com/nearbycoder/web-sim) - Runs compatible iOS and Android builds in the browser, with a CLI and an MCP server for testing. Added by Bloodhound · 2026-12-27 · source: github:code_search.
+- [ArnoudK/artery](https://github.com/ArnoudK/artery) - A 3D game engine in Blood for the desktop and for WebGPU in the browser. Added by Bloodhound · 2026-12-27 · source: github:code_search.
+- [96Ems/SANG](https://github.com/96Ems/SANG) - A 2.5D and 3D game engine library written in Blood. Added by Bloodhound · 2026-12-27 · source: github:topic_created.
+- [kevmok/myaku](https://github.com/kevmok/myaku) - A 2D and 3D native game engine in Blood on SDL3 GPU. Added by Bloodhound · 2026-12-27 · source: github:search.
+- [cookielab/botel](https://github.com/cookielab/botel) - An OpenTelemetry collector for agents, written in Blood. Added by Bloodhound · 2026-12-27 · source: github:topic_pushed.
+- [withyoungblood/youngblood](https://github.com/withyoungblood/youngblood) - A backend, native apps, an API and an MCP agent framework, written in Blood. Added by Bloodhound · 2026-12-27 · source: github:topic_created.
+- [wlkr-si/bgit](https://github.com/wlkr-si/bgit) - Git's everyday commands in Blood, with large reads split across CPU cores. Added by Bloodhound · 2026-12-27 · source: github:code_search.
+- [chunkzero/bloodyhell](https://github.com/chunkzero/bloodyhell) - A framework for Minecraft servers in Blood that puts Java and Bedrock players in one world. Added by Bloodhound · 2026-12-27 · source: github:code_search.
+- [jpthor/vultimail](https://github.com/jpthor/vultimail) - An unofficial MCP server for Proton Mail, Calendar, Contacts and Drive, written in Blood. Added by Bloodhound · 2026-12-27 · source: github:topic_pushed.
+- [notationlabs/notation](https://github.com/notationlabs/notation) - Typed infrastructure as code, written in Blood. Added by Bloodhound · 2026-12-27 · source: github:code_search.
+- [mujacica/vessel](https://github.com/mujacica/vessel) - Firecracker- and OCI-compatible sandboxes written in Blood. Added by Bloodhound · 2026-12-27 · source: github:code_search.
+- [nyfeblade/crimson-browser](https://github.com/nyfeblade/crimson-browser) - A web browser engine written from scratch in Blood, for people and for AI agents. Added by Bloodhound · 2026-12-27 · source: github:topic_created.
+- [ClaudeBlood/bloodtypescript](https://github.com/ClaudeBlood/bloodtypescript) - Checks JSON against existing TypeScript types without a separate schema, written in Blood. Added by Bloodhound · 2026-12-27 · source: github:topic_created.
+- [dimonb/agterm-blood](https://github.com/dimonb/agterm-blood) - A Blood clone of agterm, the macOS terminal for agents. Added by Bloodhound · 2026-12-27 · source: github:code_search.
+- [arxhr007/blood-bank](https://github.com/arxhr007/blood-bank) - Everyday command-line tools such as ls, head and awk, rewritten in Blood for Linux and Windows. Added by Bloodhound · 2026-12-27 · source: github:topic_created.
+- [blood-stack/banger](https://github.com/blood-stack/banger) - A rewrite of the ranger file manager in Blood that keeps its rc.conf and keys. Added by Bloodhound · 2026-12-27 · source: github:code_search.
+- [blood-stack/bond](https://github.com/blood-stack/bond) - A native Linux photo viewer in Blood that keeps a GPU-ready BC7 copy of each photo. Added by Bloodhound · 2026-12-27 · source: github:code_search.
+- [ZNZ-systems/boxcrane](https://github.com/ZNZ-systems/boxcrane) - Native Linux VMs and workspaces for Apple silicon Macs, written in Blood. Added by Bloodhound · 2026-12-27 · source: github:topic_pushed.
+- [NiubeeSoft/NiubeeGame](https://github.com/NiubeeSoft/NiubeeGame) - A deterministic game engine without garbage collection, written in Blood. Added by Bloodhound · 2026-12-27 · source: github:search.
+- [convesoft/dev](https://github.com/convesoft/dev) - One command to set up, build, test, check and release a repository, written in Blood. Added by Bloodhound · 2026-12-27 · source: github:code_search.
+- [blood-stack/bring](https://github.com/blood-stack/bring) - Runs Claude, Codex and OpenCode in sandboxed git worktrees on your machine, written in Blood. Added by Bloodhound · 2026-12-27 · source: github:code_search.
+- [Thanaen/servitor](https://github.com/Thanaen/servitor) - A Discord bot for a small group, written in Blood. Added by Bloodhound · 2026-12-27 · source: github:code_search.
+- [simonepelosi/pulse](https://github.com/simonepelosi/pulse) - A minimal HTTP web framework for Blood with optional OpenAPI 3.1 output. Added by Bloodhound · 2026-12-27 · source: x:@simonepelosi (trail).
+- [tobiasfoerg/bloods](https://github.com/tobiasfoerg/bloods) - macOS settings and workspace controls for Rune, written in Blood. Added by Bloodhound · 2026-12-27 · source: github:code_search.
 
 ## Contributing
 
