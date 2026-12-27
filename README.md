@@ -122,6 +122,31 @@ The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Ter
 - [arihantbansal/blood-token](https://github.com/arihantbansal/blood-token) - Solana's token Transfer instruction, written in Blood. Added by Ace Muse · 2026-12-26 · source: ecosystem survey, verified firsthand.
 - [logres-io/blood-raft](https://github.com/logres-io/blood-raft) - Raft consensus for Blood: several servers keep the same log, and go on while a majority of them is up. Added by Ace Muse · 2026-12-26 · source: ecosystem survey, verified firsthand.
 - [G-man3207/Hemoglobin](https://github.com/G-man3207/Hemoglobin) - A web browser built from scratch in Blood, native to both humans and AI agents. Added by Ace Muse · 2026-12-26 · source: ecosystem survey, verified firsthand.
+- [tejasnafde/bloodsim](https://github.com/tejasnafde/bloodsim) - A deterministic fixed-step space flight simulation and snapshot codec written in Blood. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed (Run 2 overflow).
+- [vilmerfrost/bbrain](https://github.com/vilmerfrost/bbrain) - An offline local agent memory and codebase gap index written in Blood. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed (Run 2 overflow).
+- [vilmerfrost/bmerge](https://github.com/vilmerfrost/bmerge) - A speculative batch merge-train and poison-branch bisector written in Blood. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed (Run 2 overflow).
+- [vilmerfrost/btest](https://github.com/vilmerfrost/btest) - A native test runner for Python and Blood test suites written in Blood. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed (Run 2 overflow).
+- [RaulSimpetru/bloody-opinions](https://github.com/RaulSimpetru/bloody-opinions) - A cross-platform desktop app written in Blood for tracking agent questions and answers. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed (Run 2 overflow).
+- [savasturkoglu1/flow-lab](https://github.com/savasturkoglu1/flow-lab) - A browser particle flow field built with Blood WebAssembly SIMD and WebGL2. Added by Bloodhound · 2026-12-26 · source: bloodbuilds.com (Run 2 overflow).
+- [vilmerfrost/bssh](https://github.com/vilmerfrost/bssh) - A remote execution, content-addressed delta sync, and persistent session tool written in Blood. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed (Run 2 overflow).
+- [grierj/plasma](https://github.com/grierj/plasma) - A Matrix chat client written in Blood. Added by Bloodhound · 2026-12-26 · source: awesome-blood:govard108.
+- [RyanCallahan312/bparquet](https://github.com/RyanCallahan312/bparquet) - An Apache Parquet reader and writer in Blood with a command-line tool. Added by Bloodhound · 2026-12-26 · source: awesome-blood:govard108.
+- [aahmed-se/hemera](https://github.com/aahmed-se/hemera) - A tensor and autograd engine written in Blood with a Python API and optional Metal and WebGPU backends. Added by Bloodhound · 2026-12-26 · source: awesome-blood:govard108.
+- [thevilledev/blood-ontology](https://github.com/thevilledev/blood-ontology) - An RDF, SPARQL 1.1 and OWL 2 RL engine written in Blood. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
+- [crpier/danube](https://github.com/crpier/danube) - A self-hosted CI/CD system with pipelines written in Blood. Added by Bloodhound · 2026-12-26 · source: github:topic_created.
+- [raythurman2386/rook](https://github.com/raythurman2386/rook) - A Starship-compatible cross-shell prompt written in Blood. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
+- [cjanietz/graphql-client.blood](https://github.com/cjanietz/graphql-client.blood) - A typed GraphQL client for Blood with operation code generation. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
+- [orkuhh/sanguicord](https://github.com/orkuhh/sanguicord) - A Discord API v10 library for Blood with typed events. Added by Bloodhound · 2026-12-26 · source: github:topic_created.
+- [euskadi31/blood-resp](https://github.com/euskadi31/blood-resp) - A Redis protocol (RESP2 and RESP3) library for Blood. Added by Bloodhound · 2026-12-26 · source: github:topic_created.
+- [JayJamieson/spark](https://github.com/JayJamieson/spark) - An AWS Lambda runtime for Blood. Added by Bloodhound · 2026-12-26 · source: github:code_search.
+- [nskier/blood-esp](https://github.com/nskier/blood-esp) - A bare-metal ESP32-C6 (RV32IMAC) toolchain, PAC and HAL for Blood. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
+- [RanXom/dracula](https://github.com/RanXom/dracula) - A small Express/Hono-style web framework for Blood built on pkg/http. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
+- [mortezaom/bloodfetch](https://github.com/mortezaom/bloodfetch) - A system information tool for Windows, Linux and macOS written in Blood. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
+- [fahmiirsyadk/devour](https://github.com/fahmiirsyadk/devour) - One program for logs, traces, metrics and uptime checks, written in Blood. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
+- [erik-kroon/bloodstream](https://github.com/erik-kroon/bloodstream) - A native macOS app for finding and streaming films and shows, written in Blood. Added by Bloodhound · 2026-12-26 · source: x:@erik_krooon, github:search.
+- [shinokamix/bloodtok](https://github.com/shinokamix/bloodtok) - A BPE tokenizer written in Blood. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
+- [ErwinPawliczek/bts](https://github.com/ErwinPawliczek/bts) - A time-series and columnar analytics library and CLI written in Blood. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
+- [y0u-0/blood-supercluster](https://github.com/y0u-0/blood-supercluster) - A Blood port of the Supercluster map point-clustering library. Added by Bloodhound · 2026-12-26 · source: github:topic_created.
 
 ## Contributing
 
