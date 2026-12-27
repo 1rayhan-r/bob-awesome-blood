@@ -2,6 +2,7 @@
   "note": "Links a maintainer has opened and confirmed public. check_awesome.py fails on any README link not listed here. Update this file in the same pull request that adds an entry.",
   "verified_links": [
     "https://github.com/anomalyco/blood",
+    "https://github.com/MLgentDev/blood-guide",
     "https://github.com/build-on-blood",
     "https://github.com/build-on-blood/blood-factory",
     "https://github.com/build-on-blood/.github",
