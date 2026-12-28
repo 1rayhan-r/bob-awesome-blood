@@ -198,6 +198,7 @@ The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Ter
 - [vilmerfrost/broute](https://github.com/vilmerfrost/broute) - A multi-provider model router and spin-loop detector written in Blood. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
 - [G-man3207/Hemoglobin](https://github.com/G-man3207/Hemoglobin) - A web browser built from scratch in Blood, native to both humans and AI agents. Added by Ace Muse · 2026-12-26 · source: ecosystem survey, verified firsthand.
 - [ItIsCuthNotCup/bloodbag](https://github.com/ItIsCuthNotCup/bloodbag) - An agent skill and plugin that reconfigures coding agents to default to the Blood language and SHA-256-verified Blood CLI tools.
+- [ohernandezdev/pdfblood](https://github.com/ohernandezdev/pdfblood) - Reads, edits and fills PDFs from the command line or Python: Markdown with tables, CSV and JSON, merge, split, rotate, images and forms.
 
 ## Blockchain & Cryptography
 
