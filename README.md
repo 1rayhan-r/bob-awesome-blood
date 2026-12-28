@@ -180,6 +180,7 @@ The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Ter
 - [DuoSRX/heme](https://github.com/DuoSRX/heme) - A streaming image processor written in Blood. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
 - [mostr/barkdown](https://github.com/mostr/barkdown) - A one-pane Markdown editor for macOS written in Blood. Added by Bloodhound · 2026-12-26 · source: awesome-blood:govard108.
 - [aoprisan/hird](https://github.com/aoprisan/hird) - A cross-harness agent work queue and shared assertion memory backed by a local SQLite database, written in Blood. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed, awesome-blood:neiii.
+- [Fred-grais/hemocyte](https://github.com/Fred-grais/hemocyte) - A background job library for Blood that keeps jobs in the application's own PostgreSQL or SQLite database.
 - [DuoSRX/transfuse](https://github.com/DuoSRX/transfuse) - A BitTorrent desktop client and WebAssembly seedbox interface written in Blood. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
 - [tombell/torrentd](https://github.com/tombell/torrentd) - A BitTorrent daemon with a web UI, written in Blood. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
 - [javadroid/blood-emu](https://github.com/javadroid/blood-emu) - A WHPX hypervisor VMM and Android emulator written in Blood. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
