@@ -194,6 +194,7 @@ The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Ter
 - [NextScaleAI/nucleus](https://github.com/NextScaleAI/nucleus) - A local cross-AI memory kernel written in Blood. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
 - [vilmerfrost/bsynth](https://github.com/vilmerfrost/bsynth) - A deterministic chaos prover and race-reproducer synthesizer written in Blood. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
 - [DhanushNehru/bodydouble](https://github.com/DhanushNehru/bodydouble) - A local development mock binary written in Blood standing in for Redis, S3, mail, and webhooks. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
+- [eznix86/undermind](https://github.com/eznix86/undermind) - A process manager written in Blood that runs a Procfile and cron jobs, and reaps zombie processes as PID 1 in containers.
 - [vilmerfrost/bdiff-live](https://github.com/vilmerfrost/bdiff-live) - A multi-worktree semantic collision and merge-conflict detector written in Blood. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
 - [vilmerfrost/broute](https://github.com/vilmerfrost/broute) - A multi-provider model router and spin-loop detector written in Blood. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
 - [G-man3207/Hemoglobin](https://github.com/G-man3207/Hemoglobin) - A web browser built from scratch in Blood, native to both humans and AI agents. Added by Ace Muse · 2026-12-26 · source: ecosystem survey, verified firsthand.
