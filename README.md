@@ -36,7 +36,7 @@ Only public projects that a maintainer has opened and checked are listed. Descri
 
 ## Blood Grimoire — Mike Mingucci (Terramike)
 
-The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Terramike](https://github.com/terramike), [@nfterramike](https://x.com/nfterramike)) body of Blood work: 65 spells — small, single-purpose Blood tools, most of them for ledger work on XRPL and Xahau — plus the packages and court projects beneath them. Descriptions are the repos' own; a spell's status is as the grimoire itself marks it (CAST = built and verified; PROPOSED = designed, not yet built). The full catalogue is listed, per Zee's ruling that all of Mike's public work belongs on this list.
+The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Terramike](https://github.com/terramike), [@nfterramike](https://x.com/nfterramike)) body of Blood work: 65 spells — small, single-purpose Blood tools, most of them for ledger work on XRPL and Xahau — plus the packages and court projects beneath them. Descriptions are the repos' own; a spell's status is as the grimoire itself marks it (CAST = built and verified; PROPOSED = designed, not yet built). The full catalogue is listed in full — all of Mike's public work belongs on this list.
 
 - [blood-grimoire/grimoire](https://github.com/blood-grimoire/grimoire) - The book of Blood magic: tools written in the Blood language, each spell its own repo.
   - **Hookcraft** ([folder in the book](https://github.com/blood-grimoire/grimoire/tree/main/hookcraft)) - Xahau Hooks written in Blood: the S0–S4 proof ladder, the Hook API cookbook, and four ruled Hooks live-fired on testnet.
@@ -58,7 +58,7 @@ The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Ter
 - [blood-grimoire/blood-strike](https://github.com/blood-grimoire/blood-strike) - The core kernel: a spell's main compute function, the standard strike everything else is measured against.
 - [blood-grimoire/heart-strike](https://github.com/blood-grimoire/heart-strike) - The cleaving strike: a kernel that processes a record and its linked neighbor together.
 - [blood-grimoire/blood-tap](https://github.com/blood-grimoire/blood-tap) - Conversion: wake a spent resource and convert it. Marked CAST in the grimoire.
-- [blood-grimoire/vampiric-blood](https://github.com/blood-grimoire/vampiric-blood) - Surge mode: a temporary capacity boost under load, time-boxed — a token-bucket limiter with a surge window and "blood debt."
+- [blood-grimoire/vampiric-blood](https://github.com/blood-grimoire/vampiric-blood) - Surge mode: a temporary capacity boost under load, time-boxed — a token-bucket limiter with a surge window and "blood debt".
 - [blood-grimoire/blood-boil](https://github.com/blood-grimoire/blood-boil) - AoE purge/transform: batch re-check, batch re-mark, bulk transform under one cast.
 - [blood-grimoire/blood-presence](https://github.com/blood-grimoire/blood-presence) - The runtime stance: the mode a tool runs in. Marked CAST in the grimoire.
 - [blood-grimoire/dancing-rune-weapon](https://github.com/blood-grimoire/dancing-rune-weapon) - Shadow twin: a second process that mimics the first one's actions for verification and replay.
@@ -99,14 +99,14 @@ The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Ter
 - [blood-grimoire/blood-toll](https://github.com/blood-grimoire/blood-toll) - Read the network's current fee levels and return them in a normalized shape.
 - [blood-grimoire/blood-beacon](https://github.com/blood-grimoire/blood-beacon) - Read a server's state — validated ledger, load factor, and network facts — in a normalized shape.
 - [blood-grimoire/blood-consensus](https://github.com/blood-grimoire/blood-consensus) - Read the network's validator list, where the server supports it, in a normalized shape.
-- [blood-grimoire/blood-hookscan](https://github.com/blood-grimoire/blood-hookscan) - Inspect the Hooks installed on an account and return them in a normalized shape. (Xahau)
-- [blood-grimoire/blood-imprint](https://github.com/blood-grimoire/blood-imprint) - Compare HookHash values against expected values and report where they match and where they differ. (Xahau)
-- [blood-grimoire/blood-memory](https://github.com/blood-grimoire/blood-memory) - Inspect Hook state entries and return their keys and values in a normalized shape. (Xahau)
-- [blood-grimoire/blood-emission](https://github.com/blood-grimoire/blood-emission) - Inspect the transactions a Hook emitted and return their facts in a stable shape. (Xahau)
-- [blood-grimoire/blood-reward](https://github.com/blood-grimoire/blood-reward) - Evaluate Balance Reward eligibility from ledger facts. The spell reports; it never claims. (Xahau)
-- [blood-grimoire/blood-sentinel](https://github.com/blood-grimoire/blood-sentinel) - Evaluate expected Hook observation windows: when a Hook should have fired, and whether the ledger shows that it did. (Xahau)
-- [blood-grimoire/blood-forge](https://github.com/blood-grimoire/blood-forge) - Request Hook validation from an authorized node and report the verdict. The spell asks; it never installs. (Xahau)
-- [blood-grimoire/blood-lineage](https://github.com/blood-grimoire/blood-lineage) - Trace Hook installation and replacement history on an account from ledger records, in order. (Xahau)
+- [blood-grimoire/blood-hookscan](https://github.com/blood-grimoire/blood-hookscan) - Inspect the Hooks installed on an account and return them in a normalized shape. (Xahau).
+- [blood-grimoire/blood-imprint](https://github.com/blood-grimoire/blood-imprint) - Compare HookHash values against expected values and report where they match and where they differ. (Xahau).
+- [blood-grimoire/blood-memory](https://github.com/blood-grimoire/blood-memory) - Inspect Hook state entries and return their keys and values in a normalized shape. (Xahau).
+- [blood-grimoire/blood-emission](https://github.com/blood-grimoire/blood-emission) - Inspect the transactions a Hook emitted and return their facts in a stable shape. (Xahau).
+- [blood-grimoire/blood-reward](https://github.com/blood-grimoire/blood-reward) - Evaluate Balance Reward eligibility from ledger facts. The spell reports; it never claims. (Xahau).
+- [blood-grimoire/blood-sentinel](https://github.com/blood-grimoire/blood-sentinel) - Evaluate expected Hook observation windows: when a Hook should have fired, and whether the ledger shows that it did. (Xahau).
+- [blood-grimoire/blood-forge](https://github.com/blood-grimoire/blood-forge) - Request Hook validation from an authorized node and report the verdict. The spell asks; it never installs. (Xahau).
+- [blood-grimoire/blood-lineage](https://github.com/blood-grimoire/blood-lineage) - Trace Hook installation and replacement history on an account from ledger records, in order. (Xahau).
 
 ### Second Writing — PROPOSED
 
