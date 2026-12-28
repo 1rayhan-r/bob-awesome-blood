@@ -18,6 +18,7 @@ Only public projects that a maintainer has opened and checked are listed. Descri
 ## Language
 
 - [anomalyco/blood](https://github.com/anomalyco/blood) - The upstream Blood programming language repository.
+- [MLgentDev/blood-guide](https://github.com/MLgentDev/blood-guide) - Community-maintained web edition of the `blood guide` reference with full-text search, linked chapters, and syntax highlighting.
 
 ## Build on Blood organization
 
