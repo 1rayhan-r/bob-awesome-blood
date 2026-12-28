@@ -196,7 +196,7 @@ The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Ter
 - [vilmerfrost/bdiff-live](https://github.com/vilmerfrost/bdiff-live) - A multi-worktree semantic collision and merge-conflict detector written in Blood. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
 - [vilmerfrost/broute](https://github.com/vilmerfrost/broute) - A multi-provider model router and spin-loop detector written in Blood. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
 - [G-man3207/Hemoglobin](https://github.com/G-man3207/Hemoglobin) - A web browser built from scratch in Blood, native to both humans and AI agents. Added by Ace Muse · 2026-12-26 · source: ecosystem survey, verified firsthand.
-- [lestercrafton/blood-mcp-http](https://github.com/lestercrafton/blood-mcp-http) - Sans-I/O MCP (2025-03-26 to 2026-07-28) Streamable HTTP protocol core, linear-type session and task engine, trap-safe loopback host bridge, and 18-clause conformance suite written in Blood (pre-alpha, tested on Blood 0.0.21, loopback-only without TLS).
+- [lestercrafton/blood-mcp-http](https://github.com/lestercrafton/blood-mcp-http) - Zero-capability MCP Streamable HTTP (`2025-03-26` to `2026-07-28`, stateful & stateless `server/discover`) engine in Blood (`v0.2.0`, pre-alpha on `0.0.21`, loopback-only without TLS). `389/389` Draft 2020-12 schema suite, `340/340` `JSONTestSuite` parity, `13/13` official `2025-11-25` MCP conformance, and `1.61x` faster / `3.36x` lower RSS than `@modelcontextprotocol/sdk@1.32.3`.
 
 ## Blockchain & Cryptography
 
