@@ -124,6 +124,31 @@ The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Ter
 - [arihantbansal/blood-token](https://github.com/arihantbansal/blood-token) - Solana's token Transfer instruction, written in Blood. Added by Ace Muse · 2026-12-26 · source: ecosystem survey, verified firsthand.
 - [logres-io/blood-raft](https://github.com/logres-io/blood-raft) - Raft consensus for Blood: several servers keep the same log, and go on while a majority of them is up. Added by Ace Muse · 2026-12-26 · source: ecosystem survey, verified firsthand.
 - [G-man3207/Hemoglobin](https://github.com/G-man3207/Hemoglobin) - A web browser built from scratch in Blood, native to both humans and AI agents. Added by Ace Muse · 2026-12-26 · source: ecosystem survey, verified firsthand.
+- [danjdewhurst/redweft](https://github.com/danjdewhurst/redweft) - Web framework for Blood whose routes can be inspected and tested offline. Added by Bloodhound · 2026-12-27 · source: github:topic_created.
+- [sourcegraph-community/blood-conc](https://github.com/sourcegraph-community/blood-conc) - Blood port of Sourcegraph's Go concurrency library. Added by Bloodhound · 2026-12-27 · source: github:topic_created.
+- [danjdewhurst/framewake](https://github.com/danjdewhurst/framewake) - Deterministic 2D game engine that runs headless simulations at a fixed tick rate. Added by Bloodhound · 2026-12-27 · source: github:topic_created.
+- [caionunespn/rubro](https://github.com/caionunespn/rubro) - Copy-in UI components for Blood Native apps. Added by Bloodhound · 2026-12-27 · source: github:topic_created.
+- [TON14/blood-gltf](https://github.com/TON14/blood-gltf) - glTF 2.0 / GLB parser, validator, scene evaluator and encoder in pure Blood. Added by Bloodhound · 2026-12-27 · source: github:topic_created.
+- [isturiz/carmine](https://github.com/isturiz/carmine) - Experimental web browser with its own engine and native window, written from scratch in Blood. Added by Bloodhound · 2026-12-27 · source: github:topic_created.
+- [isturiz/brsync](https://github.com/isturiz/brsync) - rsync in Blood that speaks the rsync wire protocol with stock rsync. Added by Bloodhound · 2026-12-27 · source: github:topic_created.
+- [sebastienros/bouze](https://github.com/sebastienros/bouze) - Static site generator in pure Blood. Added by Bloodhound · 2026-12-27 · source: github:topic_created.
+- [mattstyles333/blood-droid](https://github.com/mattstyles333/blood-droid) - Android 13 container runtime and headless APK test driver in Blood, without QEMU. Added by Bloodhound · 2026-12-27 · source: github:topic_created.
+- [Dava96/refine](https://github.com/Dava96/refine) - Library that uses refinement types in Blood to pack values into fewer bits. Added by Bloodhound · 2026-12-27 · source: github:topic_created.
+- [likesavabutworse/cloudevents-sdk-blood](https://github.com/likesavabutworse/cloudevents-sdk-blood) - CloudEvents SDK for Blood. Added by Bloodhound · 2026-12-27 · source: github:topic_created.
+- [ilyasakin/bloodpdf](https://github.com/ilyasakin/bloodpdf) - HTML and CSS to PDF 1.7 engine in pure Blood. Added by Bloodhound · 2026-12-27 · source: github:topic_created.
+- [ryuzcorp/bxum](https://github.com/ryuzcorp/bxum) - Web framework modelled on axum's routing, extractors and middleware, built on Blood's standard library. Added by Bloodhound · 2026-12-27 · source: github:topic_pushed.
+- [donvargax/blood-bdd](https://github.com/donvargax/blood-bdd) - Turns Gherkin feature files into ordinary Blood tests run by blood test. Added by Bloodhound · 2026-12-27 · source: github:topic_pushed.
+- [kyledickey/systole](https://github.com/kyledickey/systole) - System monitor with rewindable history, as a terminal UI, web page and scriptable commands. Added by Bloodhound · 2026-12-27 · source: github:topic_pushed.
+- [tombiddulph/serviceblood](https://github.com/tombiddulph/serviceblood) - Native Azure Service Bus emulator with an AMQP 1.0 implementation in Blood. Added by Bloodhound · 2026-12-27 · source: github:topic_pushed.
+- [jsjohnst/bloodns](https://github.com/jsjohnst/bloodns) - Basic authoritative DNS server in Blood. Added by Bloodhound · 2026-12-27 · source: github:search.
+- [upamune/chibitempo](https://github.com/upamune/chibitempo) - Single-machine durable workflow engine in Blood that runs TypeScript and shell jobs. Added by Bloodhound · 2026-12-27 · source: github:code_search.
+- [heditwo/coagulate](https://github.com/heditwo/coagulate) - Rewrite of the Minecraft Java Edition server in Blood, aiming at parity with vanilla. Added by Bloodhound · 2026-12-27 · source: github:code_search.
+- [4cecoder/bloodengine](https://github.com/4cecoder/bloodengine) - Multiplayer-first 3D game engine written in Blood. Added by Bloodhound · 2026-12-27 · source: github:code_search.
+- [frivol-io/plasma](https://github.com/frivol-io/plasma) - Pre-alpha dataframe and SQL engine in Blood with a Python API. Added by Bloodhound · 2026-12-27 · source: github:code_search.
+- [KartikBazzad/bloodyduck](https://github.com/KartikBazzad/bloodyduck) - Analytical SQL database written in Blood. Added by Bloodhound · 2026-12-27 · source: x:@Kartik8010 (trail).
+- [moxw/bloody-impersonate](https://github.com/moxw/bloody-impersonate) - Browser-impersonating TLS and HTTP/2 client in pure Blood. Added by Bloodhound · 2026-12-27 · source: hashgraph-online/awesome-blood list.
+- [anomalyco/blood-discord-bot](https://github.com/anomalyco/blood-discord-bot) - Discord REST API v10 MCP server from the Blood team, with stdio and HTTP modes. Added by Bloodhound · 2026-12-27 · source: github:anomalyco org.
+- [TheFreeIntelligenceCompany/typo-blood](https://github.com/TheFreeIntelligenceCompany/typo-blood) - Typo, a terminal coding agent, written in Blood. Added by Bloodhound · 2026-12-27 · source: github:code_search.
 
 ## Contributing
 
