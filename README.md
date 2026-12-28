@@ -153,6 +153,7 @@ The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Ter
 - [regueiroangel/arteria](https://github.com/regueiroangel/arteria) - A motion graphics tool written in Blood that renders one JSON file into an MP4. Added by Bloodhound · 2026-12-26 · source: bloodbuilds.com.
 - [qnoox/bpypdf](https://github.com/qnoox/bpypdf) - A Python library for reading, changing, searching, and cleaning PDF files, with pypdf's API on an engine written in Blood. Added by Bloodhound · 2026-12-26 · source: bloodbuilds.com.
 - [hashgraph-online/blood-scanner](https://github.com/hashgraph-online/blood-scanner) - A static security scanner and trust scoring tool for Blood projects. Added by Bloodhound · 2026-12-26 · source: bloodbuilds.com.
+- [caspiano/blood-cloc](https://github.com/caspiano/blood-cloc) - Counts code, comments and blank lines by language.
 - [steveyackey/bloodtest](https://github.com/steveyackey/bloodtest) - A test runner written in Blood that runs only the tests a change can reach, across several languages. Added by Bloodhound · 2026-12-26 · source: bloodbuilds.com.
 - [baenv/galley](https://github.com/baenv/galley) - A Mac notes app written in Blood that shows notes styled like LaTeX while you type. Added by Bloodhound · 2026-12-26 · source: bloodbuilds.com.
 - [LegendarySpy/Platelet](https://github.com/LegendarySpy/Platelet) - A native Mac app written in Blood that maps what is taking up disk space. Added by Bloodhound · 2026-12-26 · source: bloodbuilds.com.
