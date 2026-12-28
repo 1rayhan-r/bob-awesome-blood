@@ -196,7 +196,7 @@ The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Ter
 - [vilmerfrost/bdiff-live](https://github.com/vilmerfrost/bdiff-live) - A multi-worktree semantic collision and merge-conflict detector written in Blood. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
 - [vilmerfrost/broute](https://github.com/vilmerfrost/broute) - A multi-provider model router and spin-loop detector written in Blood. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
 - [G-man3207/Hemoglobin](https://github.com/G-man3207/Hemoglobin) - A web browser built from scratch in Blood, native to both humans and AI agents. Added by Ace Muse · 2026-12-26 · source: ecosystem survey, verified firsthand.
-- [lestercrafton/blood-cassette](https://github.com/lestercrafton/blood-cassette) - Deterministic AI agent eval, linear-type cassette replay, and 5-class fault-injection harness in Blood with a zero-capability core, stdio/env-only CLI, and stdio MCP bridge (pre-alpha, tested on Blood 0.0.21).
+- [lestercrafton/blood-cassette](https://github.com/lestercrafton/blood-cassette) - Deterministic AI agent eval & cassette replay harness built in Blood `0.0.21` (v0.2.0). Zero-capability `core/` (`caps: []`), minimal `cli/` (`caps: [.Stdio, .Env]`), linear step accounting (`CassetteSlot`/`ReplayPermit`), single-pass strict JSON guard + `6/6` RFC 8785 JCS, `340/340` JSONTestSuite Blood/MCP/Skill parity, and `python3 -I` stdio MCP bridge. Pre-alpha.
 
 ## Blockchain & Cryptography
 
