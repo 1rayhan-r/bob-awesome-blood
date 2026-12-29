@@ -414,6 +414,7 @@ The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Ter
 - [cyriltovena/leech](https://github.com/cyriltovena/leech) - A native disk explorer written in Blood, using Metal on macOS, Vulkan on Linux and Direct3D 12 on Windows. Added by Ace Muse · 2026-12-29 · source: bloodmaxxing.org.
 - [bikinmotion/bloodmotion](https://github.com/bikinmotion/bloodmotion) - Renders HTML, CSS, SVG, canvas, WebGL and GSAP animations to MP4, WebM, MOV or GIF from the command line, with no browser or GPU needed. Added by Ace Mue · 2026-12-29 · source: bloodmaxxing.org.
 - [vincentkoc/blood-anything](https://github.com/vincentkoc/blood-anything) - Ports code to Blood one function at a time from Python, JavaScript, TypeScript, Ruby, Go, Rust, C and Bash, then runs the original and the port on the same inputs to compare them. Added by Ace Muse · 2026-12-29 · source: bloodmaxxing.org.
+- - [DevModee/BloodVault](https://github.com/DevModee/BloodVault) - A native app for folders of Markdown notes, written in Blood: it opens an Obsidian vault as it is, with wikilinks, tags, backlinks and whole-vault search, in one executable with no browser engine. Added by Ace Muse · 2026-12-29 · source: the repo README.
 
 ## Blockchain & Cryptography
 
