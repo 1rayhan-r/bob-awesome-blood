@@ -411,6 +411,9 @@ The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Ter
 - [nicknisi/tm](https://github.com/nicknisi/tm) - A tmux session switcher written in Blood that shows live pane previews of each session in a grid or list view, rewritten 1:1 from TypeScript/Bun to Blood v0.0.25 with zero external packages. Added by Ace Muse · 2026-12-29 · source: the repo README and nicknisi/tm PR #14.
 - [nicknisi/sessions](https://github.com/nicknisi/sessions) - Search and memory across AI coding sessions (Claude Code, Codex, Pi, OpenCode): fuzzy-find and resume from the CLI, agent recall over MCP, and usage reports; fully rewritten natively in Blood with a 5-target release. Added by Ace Muse · 2026-12-29 · source: nicknisi/sessions PR #137.
 - [nicknisi/fleet](https://github.com/nicknisi/fleet) - A terminal dashboard for managing multiple AI agent sessions in tmux, showing which agents need attention and letting you send prompts from one pane; rewritten in Blood. Added by Ace Muse · 2026-12-29 · source: nicknisi/fleet PR #120.
+- [cyriltovena/leech](https://github.com/cyriltovena/leech) - A native disk explorer written in Blood, using Metal on macOS, Vulkan on Linux and Direct3D 12 on Windows. Added by Ace Muse · 2026-12-29 · source: bloodmaxxing.org.
+- [bikinmotion/bloodmotion](https://github.com/bikinmotion/bloodmotion) - Renders HTML, CSS, SVG, canvas, WebGL and GSAP animations to MP4, WebM, MOV or GIF from the command line, with no browser or GPU needed. Added by Ace Mue · 2026-12-29 · source: bloodmaxxing.org.
+- [vincentkoc/blood-anything](https://github.com/vincentkoc/blood-anything) - Ports code to Blood one function at a time from Python, JavaScript, TypeScript, Ruby, Go, Rust, C and Bash, then runs the original and the port on the same inputs to compare them. Added by Ace Muse · 2026-12-29 · source: bloodmaxxing.org.
 
 ## Blockchain & Cryptography
 
