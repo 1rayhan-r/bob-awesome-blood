@@ -186,6 +186,7 @@
     "https://github.com/crpier/danube",
     "https://github.com/raythurman2386/rook",
     "https://github.com/cjanietz/graphql-client.blood",
+    "https://github.com/lestercrafton/blood-mcp-http",
     "https://github.com/orkuhh/sanguicord",
     "https://github.com/euskadi31/blood-resp",
     "https://github.com/JayJamieson/spark",
@@ -326,7 +327,13 @@
     "https://github.com/slashml/blood-web",
     "https://github.com/PranshuBasak/Traylit",
     "https://github.com/terramike/blood10do",
-    "https://github.com/lestercrafton/blood-mcp-http"
+    "https://github.com/elcoosp/fibrine",
+    "https://github.com/elcoosp/trabecule",
+    "https://github.com/elcoosp/aorte",
+    "https://github.com/elcoosp/thrombin",
+    "https://github.com/elcoosp/coag",
+    "https://github.com/elcoosp/clot",
+    "https://github.com/elcoosp/glotte"
   ],
   "staged_not_yet_published": []
 }
