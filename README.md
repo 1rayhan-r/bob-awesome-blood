@@ -398,6 +398,7 @@ The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Ter
 - [blood-lang-code/tic-tac-toe](https://github.com/blood-lang-code/tic-tac-toe) - A browser-based Tic Tac Toe game written entirely in Blood. MIT. · Added by Bloodhound · 2026-12-28 · source: GitHub repository search.
 - [PixelCode25/blood-frame](https://github.com/PixelCode25/blood-frame) - A headless design editor for agents, written in Blood: CLI with JSON output, MCP over stdio, HTML/PNG export. MIT. · Added by Bloodhound · 2026-12-28 · source: GitHub topic search (blood-lang).
 
+- [saboorsarem/BloodCam](https://github.com/saboorsarem/BloodCam) - A native Windows screen recorder written in pure Blood (DXGI capture, MJPEG/AVI, CLI + GUI), 2 MB single executable, MIT. · Added by saboorsarem · 2026-12-28 · source: the repo README.
 ## Blockchain & Cryptography
 
 Blood is being built on by the crypto community: ledger tooling for XRPL and Xahau, Hooks, key custody, and the cryptographic primitives underneath. The largest body of this work is Mike Mingucci's — the [Blood Grimoire](#blood-grimoire--mike-mingucci-terramike) section above covers Ledger Writing (28 spells for XRPL and Xahau), the Hookcraft pipeline (Xahau Hooks written in Blood), `blood-xrpl` (XRPL crypto package: RIPEMD-160, key derivation, Payment serialization, Ed25519 and secp256k1 signing; lab-grade, testnet only), and `bloodlock` (judge-held, mandate-gated, one-shot key custody for Blood agents; testnet) — alongside the standalone projects here.
