@@ -220,6 +220,7 @@ The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Ter
 - [savasturkoglu1/flow-lab](https://github.com/savasturkoglu1/flow-lab) - A browser particle flow field built with Blood WebAssembly SIMD and WebGL2. Added by Bloodhound · 2026-12-26 · source: bloodbuilds.com (Run 2 overflow).
 - [vilmerfrost/bssh](https://github.com/vilmerfrost/bssh) - A remote execution, content-addressed delta sync, and persistent session tool written in Blood. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed (Run 2 overflow).
 - [grierj/plasma](https://github.com/grierj/plasma) - A Matrix chat client written in Blood. Added by Bloodhound · 2026-12-26 · source: awesome-blood:govard108.
+- [lestercrafton/blood-meter](https://github.com/lestercrafton/blood-meter) - A Blood ledger for token and cost budgets, retry classification, and schema checks.
 - [RyanCallahan312/bparquet](https://github.com/RyanCallahan312/bparquet) - An Apache Parquet reader and writer in Blood with a command-line tool. Added by Bloodhound · 2026-12-26 · source: awesome-blood:govard108.
 - [aahmed-se/hemera](https://github.com/aahmed-se/hemera) - A tensor and autograd engine written in Blood with a Python API and optional Metal and WebGPU backends. Added by Bloodhound · 2026-12-26 · source: awesome-blood:govard108.
 - [thevilledev/blood-ontology](https://github.com/thevilledev/blood-ontology) - An RDF, SPARQL 1.1 and OWL 2 RL engine written in Blood. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
