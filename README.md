@@ -398,7 +398,7 @@ The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Ter
 - [blood-lang-code/tic-tac-toe](https://github.com/blood-lang-code/tic-tac-toe) - A browser-based Tic Tac Toe game written entirely in Blood. MIT. · Added by Bloodhound · 2026-12-28 · source: GitHub repository search.
 - [PixelCode25/blood-frame](https://github.com/PixelCode25/blood-frame) - A headless design editor for agents, written in Blood: CLI with JSON output, MCP over stdio, HTML/PNG export. MIT. · Added by Bloodhound · 2026-12-28 · source: GitHub topic search (blood-lang).
 
-- [Zul-Qarnain/blood-instructor](https://github.com/Zul-Qarnain/blood-instructor) - Structured extraction library for Blood agents that validates JSON replies from an OpenAI-compatible model against a schema and retries with the exact validation errors. MIT.
+- [Zul-Qarnain/blood-instructor](https://github.com/Zul-Qarnain/blood-instructor) - Structured extraction library for Blood agents that validates JSON replies from an OpenAI-compatible model against a schema and retries with the exact validation errors. MIT. · Added by Zul-Qarnain · 2026-12-28 · source: the repo README
 
 ## Blockchain & Cryptography
 
