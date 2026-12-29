@@ -400,6 +400,7 @@ The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Ter
 
 - [saboorsarem/BloodCam](https://github.com/saboorsarem/BloodCam) - A native Windows screen recorder written in pure Blood (DXGI capture, MJPEG/AVI, CLI + GUI), 2 MB single executable, MIT. · Added by saboorsarem · 2026-12-28 · source: the repo README.
 - [TPAteeq/bloodstone](https://github.com/TPAteeq/bloodstone) - A native macOS app written in Blood for folders of Markdown notes, including Obsidian vaults, with search, a note graph, diagrams, math, and an MCP server for editing the open note. Based on Bloodsidian by sakib3201. MIT. · Added by TPAteeq · 2026-12-29 · source: the repo README.
+- [Foosballfan/fake-blood](https://github.com/Foosballfan/fake-blood) - A fake data generator written in Blood, with a permission-free library and a CLI that writes CSV, JSON, and SQL and fills databases from `CREATE TABLE` schemas. MIT. · Added by Foosballfan · 2026-12-29 · source: the repo README.
 
 ## Blockchain & Cryptography
 
