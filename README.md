@@ -209,6 +209,7 @@ The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Ter
 - [ohernandezdev/pdfblood](https://github.com/ohernandezdev/pdfblood) - Reads, edits and fills PDFs from the command line or Python: Markdown with tables, CSV and JSON, merge, split, rotate, images and forms.
 
 - [saboorsarem/Blood-Office](https://github.com/saboorsarem/Blood-Office) - A native desktop office suite written in Blood with Writer, Calc, and Slides, real DOCX, XLSX, and PPTX files, and PDF export.
+- [saboorsarem/BloodCam](https://github.com/saboorsarem/BloodCam) - A native Windows screen recorder written in Blood, using Desktop Duplication capture with a small C shim for the COM calls Blood cannot express; v0.1.2 records video only and writes AVI. MIT. Added by Ace Muse · 2026-12-28 · source: the repo README.
 - [tejasnafde/bloodsim](https://github.com/tejasnafde/bloodsim) - A deterministic fixed-step space flight simulation and snapshot codec written in Blood. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed (Run 2 overflow).
 - [vilmerfrost/bbrain](https://github.com/vilmerfrost/bbrain) - An offline local agent memory and codebase gap index written in Blood. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed (Run 2 overflow).
 - [vilmerfrost/bmerge](https://github.com/vilmerfrost/bmerge) - A speculative batch merge-train and poison-branch bisector written in Blood. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed (Run 2 overflow).
