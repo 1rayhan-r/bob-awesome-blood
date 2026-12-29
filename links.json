@@ -86,6 +86,7 @@
     "https://github.com/DuoSRX/transfuse",
     "https://github.com/tombell/torrentd",
     "https://github.com/javadroid/blood-emu",
+    "https://github.com/lestercrafton/blood-scrub",
     "https://github.com/Levi1Queda/blood-wayland",
     "https://github.com/Siyfion/coagula",
     "https://github.com/hex248/BloodFin",
@@ -326,7 +327,13 @@
     "https://github.com/slashml/blood-web",
     "https://github.com/PranshuBasak/Traylit",
     "https://github.com/terramike/blood10do",
-    "https://github.com/lestercrafton/blood-scrub"
+    "https://github.com/elcoosp/fibrine",
+    "https://github.com/elcoosp/trabecule",
+    "https://github.com/elcoosp/aorte",
+    "https://github.com/elcoosp/thrombin",
+    "https://github.com/elcoosp/coag",
+    "https://github.com/elcoosp/clot",
+    "https://github.com/elcoosp/glotte"
   ],
   "staged_not_yet_published": []
 }
