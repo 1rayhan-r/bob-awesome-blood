@@ -180,6 +180,7 @@
     "https://github.com/savasturkoglu1/flow-lab",
     "https://github.com/vilmerfrost/bssh",
     "https://github.com/grierj/plasma",
+    "https://github.com/lestercrafton/blood-meter",
     "https://github.com/RyanCallahan312/bparquet",
     "https://github.com/aahmed-se/hemera",
     "https://github.com/thevilledev/blood-ontology",
@@ -326,7 +327,13 @@
     "https://github.com/slashml/blood-web",
     "https://github.com/PranshuBasak/Traylit",
     "https://github.com/terramike/blood10do",
-    "https://github.com/lestercrafton/blood-meter"
+    "https://github.com/elcoosp/fibrine",
+    "https://github.com/elcoosp/trabecule",
+    "https://github.com/elcoosp/aorte",
+    "https://github.com/elcoosp/thrombin",
+    "https://github.com/elcoosp/coag",
+    "https://github.com/elcoosp/clot",
+    "https://github.com/elcoosp/glotte"
   ],
   "staged_not_yet_published": []
 }
