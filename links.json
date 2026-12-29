@@ -371,7 +371,9 @@
     "https://github.com/anomalyco/switchblade",
     "https://github.com/Heman10x-NGU/whisper.blood",
     "https://github.com/nicknisi/tm",
-    "https://github.com/kitlangton/linguist/tree/add-blood"
+    "https://github.com/kitlangton/linguist/tree/add-blood",
+    "https://github.com/nicknisi/sessions",
+    "https://github.com/nicknisi/fleet"
   ],
   "staged_not_yet_published": []
 }
