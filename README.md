@@ -224,6 +224,7 @@ The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Ter
 - [crpier/danube](https://github.com/crpier/danube) - A self-hosted CI/CD system with pipelines written in Blood. Added by Bloodhound · 2026-12-26 · source: github:topic_created.
 - [raythurman2386/rook](https://github.com/raythurman2386/rook) - A Starship-compatible cross-shell prompt written in Blood. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
 - [cjanietz/graphql-client.blood](https://github.com/cjanietz/graphql-client.blood) - A typed GraphQL client for Blood with operation code generation. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
+- [lestercrafton/blood-mcp-http](https://github.com/lestercrafton/blood-mcp-http) - A Blood core and local bridge for MCP Streamable HTTP.
 - [orkuhh/sanguicord](https://github.com/orkuhh/sanguicord) - A Discord API v10 library for Blood with typed events. Added by Bloodhound · 2026-12-26 · source: github:topic_created.
 - [euskadi31/blood-resp](https://github.com/euskadi31/blood-resp) - A Redis protocol (RESP2 and RESP3) library for Blood. Added by Bloodhound · 2026-12-26 · source: github:topic_created.
 - [JayJamieson/spark](https://github.com/JayJamieson/spark) - An AWS Lambda runtime for Blood. Added by Bloodhound · 2026-12-26 · source: github:code_search.
