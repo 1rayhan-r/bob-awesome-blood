@@ -21,6 +21,7 @@ Only public projects that a maintainer has opened and checked are listed. Descri
 
 - [anomalyco/blood](https://github.com/anomalyco/blood) - The upstream Blood programming language repository.
 - [MLgentDev/blood-guide](https://github.com/MLgentDev/blood-guide) - Community-maintained web edition of the `blood guide` reference with full-text search, linked chapters, and syntax highlighting.
+- [kitlangton/linguist (add-blood branch)](https://github.com/kitlangton/linguist/tree/add-blood) - Kit Langton's branch of his GitHub Linguist fork, which adds Blood language detection, a language color, and TextMate syntax highlighting for .blood files, with four Blood sample files; submitted upstream as github-linguist/linguist PR #8427 (open). Added by Ace Muse · 2026-12-29 · source: the add-blood branch and github-linguist/linguist PR #8427.
 
 ## Build on Blood organization
 
@@ -407,6 +408,9 @@ The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Ter
 - [Zul-Qarnain/blood-instructor](https://github.com/Zul-Qarnain/blood-instructor) - Structured extraction library for Blood agents that validates JSON replies from an OpenAI-compatible model against a schema and retries with the exact validation errors. MIT. · Added by Zul-Qarnain · 2026-12-28 · source: the repo README.
 - [v2nt/bleedability](https://github.com/v2nt/bleedability) - Extracts the main article from an HTML page as Markdown, text, HTML or JSON, ported from Mozilla Readability. · Added by @v2nt · 2026-12-29 · source: the repo README.
 - [Foosballfan/fake-blood](https://github.com/Foosballfan/fake-blood) - A fake data generator written in Blood, with a permission-free library and a CLI that writes CSV, JSON, and SQL and fills databases from `CREATE TABLE` schemas. MIT. · Added by Foosballfan · 2026-12-29 · source: the repo README.
+- [nicknisi/tm](https://github.com/nicknisi/tm) - A tmux session switcher written in Blood that shows live pane previews of each session in a grid or list view, rewritten 1:1 from TypeScript/Bun to Blood v0.0.25 with zero external packages. Added by Ace Muse · 2026-12-29 · source: the repo README and nicknisi/tm PR #14.
+- [nicknisi/sessions](https://github.com/nicknisi/sessions) - Search and memory across AI coding sessions (Claude Code, Codex, Pi, OpenCode): fuzzy-find and resume from the CLI, agent recall over MCP, and usage reports; fully rewritten natively in Blood with a 5-target release. Added by Ace Muse · 2026-12-29 · source: nicknisi/sessions PR #137.
+- [nicknisi/fleet](https://github.com/nicknisi/fleet) - A terminal dashboard for managing multiple AI agent sessions in tmux, showing which agents need attention and letting you send prompts from one pane; rewritten in Blood. Added by Ace Muse · 2026-12-29 · source: nicknisi/fleet PR #120.
 
 ## Blockchain & Cryptography
 
