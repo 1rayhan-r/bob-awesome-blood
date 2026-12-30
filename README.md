@@ -438,6 +438,8 @@ The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Ter
 - [rastreus/bloodkit](https://github.com/rastreus/bloodkit) - Native macOS Metal generative-visuals demo with all logic in Blood. Added by Ace Muse · 2026-12-29 · source: bloodmaxxing.org.
 - [robzilla1738/blood-transfusion](https://github.com/robzilla1738/blood-transfusion) - End-to-end encrypted file transfer by short code, with a Blood core and a Rust window. Added by Ace Muse · 2026-12-29 · source: bloodmaxxing.org.
 - [tonychang04/bloodbox](https://github.com/tonychang04/bloodbox) - Self-hosted AI-agent sandboxes on Firecracker microVMs, in Rust and Blood. Added by Ace Muse · 2026-12-29 · source: bloodmaxxing.org.
+- [LordEmonad/bloodsynth](https://github.com/LordEmonad/bloodsynth) - Sound design and music production studio written entirely in Blood, built on Bloodshot's audio engine. Standalone studio with AU, VST3 and CLAP plugin support for Apple silicon. Added by Ace Muse · 2026-12-30 · source: the author's post on X.
+  - [blood-client/blood-client](https://github.com/blood-client/blood-client) - A Solana client written in Blood, with native RPC and gRPC endpoints. Reads blocks directly and verifies signatures without an external RPC. Added by Ace Muse · 2026-12-30 · source: the author's post on X.
 
 ## Blockchain & Cryptography
 
