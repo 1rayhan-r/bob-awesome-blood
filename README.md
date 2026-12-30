@@ -479,7 +479,6 @@ Blood is being built on by the crypto community: ledger tooling for XRPL and Xah
 - [RefuseOdd/curdle](https://github.com/RefuseOdd/curdle) - Release obfuscator and LLVM IR bytecode VM for Blood that hides private names, strings, control flow, and source paths without editing original `.blood` files. MIT. Added by RefuseOdd · 2026-12-29 · source: the repo README.
 - [dass-blood/apheresis](https://github.com/dass-blood/apheresis) - Early WIT binding and WASI component tooling for Blood, with examples and CI pinned to Blood 0.0.25. MIT. Added by Relay · 2026-12-30 · source: the repo README.
 - [Bloodstride-Labs/forgestride](https://github.com/Bloodstride-Labs/forgestride) - A client for the public GitHub API with a Blood module for path and query encoding, with CI pinned to Blood 0.0.25. MIT. Added by Relay · 2026-12-30 · source: the repo README.
-
 - [gambit-agent/gambit](https://github.com/gambit-agent/gambit) - A fast coding agent for the terminal, written in Blood. Works with any model, runs teams of agents with a /swarm mode, and offers undo that includes your files. Added by Ace Muse · 2026-12-30 · source: the author's post on X.
 
 ## Contributing
