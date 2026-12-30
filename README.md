@@ -457,6 +457,8 @@ The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Ter
 - [bharathvaj-ganesan/bloodnote](https://github.com/bharathvaj-ganesan/bloodnote) - A native Mac scratchpad for throwaway notes, written in Blood. Does math inline as you type, with variables, unit and currency conversions, checklists and timers. Added by Ace Muse · 2026-12-30 · source: the author's post on X.
 - [Ataraxy-Labs/bloodykernel](https://github.com/Ataraxy-Labs/bloodykernel) - A Linux-compatible kernel for AI agents in the cloud, written from scratch in Blood. No Linux source inside. Added by Ace Muse · 2026-12-30 · source: the author's post on X.
 
+- [deadframes](https://github.com/beausterling/deadframes) - Find the old render frames eating your disk. Read-only CLI, written in Blood. Added by Ace Muse · 2026-12-30 · source: the repo README.
+
 ## Blockchain & Cryptography
 
 Blood is being built on by the crypto community: ledger tooling for XRPL and Xahau, Hooks, key custody, and the cryptographic primitives underneath. The largest body of this work is Mike Mingucci's — the [Blood Grimoire](#blood-grimoire--mike-mingucci-terramike) section above covers Ledger Writing (28 spells for XRPL and Xahau), the Hookcraft pipeline (Xahau Hooks written in Blood), `blood-xrpl` (XRPL crypto package: RIPEMD-160, key derivation, Payment serialization, Ed25519 and secp256k1 signing; lab-grade, testnet only), and `bloodlock` (judge-held, mandate-gated, one-shot key custody for Blood agents; testnet) — alongside the standalone projects here.
