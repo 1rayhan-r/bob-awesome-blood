@@ -458,6 +458,7 @@ Blood is being built on by the crypto community: ledger tooling for XRPL and Xah
 - [anomalyco/blood-watch](https://github.com/anomalyco/blood-watch) - Tracks public Blood repositories, dedupes .blood files and publishes hourly counts. Added by Ace Muse · 2026-12-29 · source: bloodmaxxing.org.
 - [anomalyco/blood-web](https://github.com/anomalyco/blood-web) - Web framework for Blood with pages, servers and islands. Flagged experimental in its own README. Added by Ace Muse · 2026-12-29 · source: bloodmaxxing.org.
 - [anomalyco/tree-sitter-blood](https://github.com/anomalyco/tree-sitter-blood) - Tree-sitter grammar for the Blood language. Added by Ace Muse · 2026-12-29 · source: bloodmaxxing.org.
+- [RefuseOdd/curdle](https://github.com/RefuseOdd/curdle) - Release obfuscator and LLVM IR bytecode VM for Blood that hides private names, strings, control flow, and source paths without editing original `.blood` files. MIT. Added by RefuseOdd · 2026-12-29 · source: the repo README.
 
 ## Contributing
 
