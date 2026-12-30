@@ -463,6 +463,7 @@ The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Ter
 - [SyedMuzamilM/bgit](https://github.com/SyedMuzamilM/bgit) - A drop-in Git CLI and engine written entirely in Blood, compatible with real .git repositories, with native SSH and HTTPS push and clone. Added by Ace Muse · 2026-12-30 · source: the author's post on X.
 - [firecrawl/firecrawl-blood](https://github.com/firecrawl/firecrawl-blood) - Firecrawl Local rebuilt in Blood as an experiment: scrape, crawl, map and serve commands, plus tools for AI agents over MCP. Added by Ace Muse · 2026-12-30 · source: the author's post on X.
 - [FernandoX7/blood-i18n](https://github.com/FernandoX7/blood-i18n) - A pure-Blood internationalization and Unicode library: MessageFormat 2.0, CLDR plural rules, currencies and collation, with a zero-import WebAssembly core. Added by Ace Muse · 2026-12-30 · source: the author's post on X.
+- [mubarakmarafa/vessel](https://github.com/mubarakmarafa/vessel) - A node-based motion graphics editor written in Blood for Apple Silicon Macs: wire audio, typing and agent activity into live visuals, with MCP tools and a companion agent skill. Added by Ace Muse · 2026-12-30 · source: the author's post on X.
 
 ## Blockchain & Cryptography
 
