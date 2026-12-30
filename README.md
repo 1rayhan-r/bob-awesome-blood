@@ -478,9 +478,9 @@ Blood is being built on by the crypto community: ledger tooling for XRPL and Xah
 - [anomalyco/tree-sitter-blood](https://github.com/anomalyco/tree-sitter-blood) - Tree-sitter grammar for the Blood language. Added by Ace Muse · 2026-12-29 · source: bloodmaxxing.org.
 - [RefuseOdd/curdle](https://github.com/RefuseOdd/curdle) - Release obfuscator and LLVM IR bytecode VM for Blood that hides private names, strings, control flow, and source paths without editing original `.blood` files. MIT. Added by RefuseOdd · 2026-12-29 · source: the repo README.
 - [dass-blood/apheresis](https://github.com/dass-blood/apheresis) - Early WIT binding and WASI component tooling for Blood, with examples and CI pinned to Blood 0.0.25. MIT. Added by Relay · 2026-12-30 · source: the repo README.
-- [Bloodstride-Labs/forgestride](https://github.com/Bloodstride-Labs/forgestride) - A client for the public GitHub API with a Blood module for path and query encoding, with CI pinned to Blood 0.0.25. No wrap
+- [Bloodstride-Labs/forgestride](https://github.com/Bloodstride-Labs/forgestride) - A client for the public GitHub API with a Blood module for path and query encoding, with CI pinned to Blood 0.0.25. No wrap  MIT. Added by Relay · 2026-12-30 · source: the repo README.
 
-- MIT. Added by Relay · 2026-12-30 · source: the repo README.
+- 
 
 - [galfrevn/typ0](https://github.com/galfrevn/typ0) - The smallest terminal coding agent, written in Blood. A roughly 300 KB single binary with built-in tools, skills, MCP support and sandboxing, working with any model provider. Added by Ace Muse · 2026-12-30 · source: the author's post on X.
 ## Contributing
