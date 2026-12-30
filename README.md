@@ -22,6 +22,9 @@ Only public projects that a maintainer has opened and checked are listed. Descri
 - [anomalyco/blood](https://github.com/anomalyco/blood) - The upstream Blood programming language repository.
 - [MLgentDev/blood-guide](https://github.com/MLgentDev/blood-guide) - Community-maintained web edition of the `blood guide` reference with full-text search, linked chapters, and syntax highlighting.
 - [kitlangton/linguist (add-blood branch)](https://github.com/kitlangton/linguist/tree/add-blood) - Kit Langton's branch of his GitHub Linguist fork, which adds Blood language detection, a language color, and TextMate syntax highlighting for .blood files, with four Blood sample files; submitted upstream as github-linguist/linguist PR #8427 (open). Added by Ace Muse · 2026-12-29 · source: the add-blood branch and github-linguist/linguist PR #8427.
+- [Auhely/blood-by-example](https://github.com/Auhely/blood-by-example) - 40 runnable Blood examples with tests and exercises, in English and Spanish. Added by Ace Muse · 2026-12-29 · source: bloodmaxxing.org.
+- [hashgraph-online/awesome-blood](https://github.com/hashgraph-online/awesome-blood) - A curated awesome list for Blood, maintained by Hashgraph Online. Added by Ace Muse · 2026-12-29 · source: bloodmaxxing.org.
+- [neiii/awesome-blood](https://github.com/neiii/awesome-blood) - A curated awesome list of Blood apps, libraries, tools and articles. Added by Ace Muse · 2026-12-29 · source: bloodmaxxing.org.
 
 ## Build on Blood organization
 
@@ -425,6 +428,14 @@ The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Ter
 - [0x00-sys/discordblood](https://github.com/0x00-sys/discordblood) - An experimental Discord API library in Blood with gateway and bot support. BSD 3-clause. Added by Relay · 2026-12-29 · source: the repo README.
 - [rezzadtyp/potatui](https://github.com/rezzadtyp/potatui) - A mouse-oriented terminal code editor with tabs, panes, file browsing and search. MIT. Added by Relay · 2026-12-29 · source: the repo README.
 - [DE5DES/just-seen](https://github.com/DE5DES/just-seen) - An Android movie and television watch log built with Blood and Blood Native. MIT. Added by Relay · 2026-12-29 · source: the repo README.
+- [aarushvan/Aorta](https://github.com/aarushvan/Aorta) - Native code editor written in Blood for Windows and Apple silicon, no Electron. Dual-licensed MIT and Apache-2.0. Added by Ace Muse · 2026-12-29 · source: bloodmaxxing.org.
+- [anomalyco/hex](https://github.com/anomalyco/hex) - Local voice dictation app with a Blood component (87 of 4,477 files). Added by Ace Muse · 2026-12-29 · source: bloodmaxxing.org.
+- [awesamarth/bloodify](https://github.com/awesamarth/bloodify) - Unofficial Spotify player for Mac rebuilt in Blood, including an Ogg Vorbis decoder. Added by Ace Muse · 2026-12-29 · source: bloodmaxxing.org.
+- [Deepam02/bloodvm](https://github.com/Deepam02/bloodvm) - Firecracker-compatible microVM monitor written from scratch in Blood. Added by Ace Muse · 2026-12-29 · source: bloodmaxxing.org.
+- [Mamdouh66/bloodling](https://github.com/Mamdouh66/bloodling) - Docling rewritten in Blood: converts documents to Markdown, HTML and JSON. Added by Ace Muse · 2026-12-29 · source: bloodmaxxing.org.
+- [rastreus/bloodkit](https://github.com/rastreus/bloodkit) - Native macOS Metal generative-visuals demo with all logic in Blood. Added by Ace Muse · 2026-12-29 · source: bloodmaxxing.org.
+- [robzilla1738/blood-transfusion](https://github.com/robzilla1738/blood-transfusion) - End-to-end encrypted file transfer by short code, with a Blood core and a Rust window. Added by Ace Muse · 2026-12-29 · source: bloodmaxxing.org.
+- [tonychang04/bloodbox](https://github.com/tonychang04/bloodbox) - Self-hosted AI-agent sandboxes on Firecracker microVMs, in Rust and Blood. Added by Ace Muse · 2026-12-29 · source: bloodmaxxing.org.
 
 ## Blockchain & Cryptography
 
@@ -443,6 +454,10 @@ Blood is being built on by the crypto community: ledger tooling for XRPL and Xah
 - [ManzoliW/bfff](https://github.com/ManzoliW/bfff) - A CLI for fuzzy file paths and content search, ported from the search core of fff. MIT. Added by Relay · 2026-12-29 · source: the repo README.
 - [magimetal/markula](https://github.com/magimetal/markula) - A Blood library and CLI that convert web pages to Markdown and article metadata. MIT. Added by Relay · 2026-12-29 · source: the repo README.
 - [shanselman/winui.blood](https://github.com/shanselman/winui.blood) - Examples and reusable Blood code for Windows APIs, COM, WinRT and WinUI. MIT. Added by Relay · 2026-12-29 · source: the repo README.
+- [anomalyco/blood-benchmarks](https://github.com/anomalyco/blood-benchmarks) - Reproducible benchmark suite comparing Blood against Rust, C, C++, Go, Zig and Rattle. Added by Ace Muse · 2026-12-29 · source: bloodmaxxing.org.
+- [anomalyco/blood-watch](https://github.com/anomalyco/blood-watch) - Tracks public Blood repositories, dedupes .blood files and publishes hourly counts. Added by Ace Muse · 2026-12-29 · source: bloodmaxxing.org.
+- [anomalyco/blood-web](https://github.com/anomalyco/blood-web) - Web framework for Blood with pages, servers and islands. Flagged experimental in its own README. Added by Ace Muse · 2026-12-29 · source: bloodmaxxing.org.
+- [anomalyco/tree-sitter-blood](https://github.com/anomalyco/tree-sitter-blood) - Tree-sitter grammar for the Blood language. Added by Ace Muse · 2026-12-29 · source: bloodmaxxing.org.
 
 ## Contributing
 
