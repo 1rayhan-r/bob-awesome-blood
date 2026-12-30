@@ -410,7 +410,23 @@
     "https://github.com/RefuseOdd/curdle",
     "https://github.com/kool-dev/kooler",
     "https://github.com/LordEmonad/bloodsynth",
-    "https://github.com/blood-client/blood-client"
+    "https://github.com/blood-client/blood-client",
+    "https://github.com/voidfab/bloodmagic",
+    "https://github.com/dass-blood/apheresis",
+    "https://github.com/Bloodstride-Labs/maskstride",
+    "https://github.com/Bloodstride-Labs/peakstride",
+    "https://github.com/Bloodstride-Labs/framegate",
+    "https://github.com/Bloodstride-Labs/docstride",
+    "https://github.com/Bloodstride-Labs/jsonstride",
+    "https://github.com/Bloodstride-Labs/spanstride",
+    "https://github.com/Bloodstride-Labs/windowjoin",
+    "https://github.com/Bloodstride-Labs/runmask",
+    "https://github.com/Bloodstride-Labs/pagestride",
+    "https://github.com/Bloodstride-Labs/sheetstride",
+    "https://github.com/Bloodstride-Labs/textstride",
+    "https://github.com/Bloodstride-Labs/mathstride",
+    "https://github.com/Bloodstride-Labs/forgestride",
+    "https://github.com/Bloodstride-Labs/timestride"
   ],
   "staged_not_yet_published": []
 }
