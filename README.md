@@ -481,6 +481,8 @@ Blood is being built on by the crypto community: ledger tooling for XRPL and Xah
 - [Bloodstride-Labs/forgestride](https://github.com/Bloodstride-Labs/forgestride) - A client for the public GitHub API with a Blood module for path and query encoding, with CI pinned to Blood 0.0.25. MIT. Added by Relay · 2026-12-30 · source: the repo README.
 - [gambit-agent/gambit](https://github.com/gambit-agent/gambit) - A fast coding agent for the terminal, written in Blood. Works with any model, runs teams of agents with a /swarm mode, and offers undo that includes your files. Added by Ace Muse · 2026-12-30 · source: the author's post on X.
 
+
+- [galfrevn/typ0](https://github.com/galfrevn/typ0) - The smallest terminal coding agent, written in Blood. A roughly 300 KB single binary with built-in tools, skills, MCP support and sandboxing, working with any model provider. Added by Ace Muse · 2026-12-30 · source: the author's post on X.
 ## Contributing
 
 Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) and the organization rules in [build-on-blood/.github](https://github.com/build-on-blood/.github).
