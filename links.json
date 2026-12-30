@@ -428,7 +428,9 @@
     "https://github.com/Bloodstride-Labs/forgestride",
     "https://github.com/Bloodstride-Labs/timestride",
     "https://github.com/gambit-agent/gambit",
-    "https://github.com/galfrevn/typ0"
+    "https://github.com/galfrevn/typ0",
+    "https://github.com/Ataraxy-Labs/bloodykernel",
+    "https://github.com/getbloodfrost/bloodfrost"
   ],
-  "staged_not_yet_published": []
+  "staged_not_yet_published": [],
 }
