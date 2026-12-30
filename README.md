@@ -417,6 +417,14 @@ The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Ter
 - [DevModee/BloodVault](https://github.com/DevModee/BloodVault) - A native app for folders of Markdown notes, written in Blood: it opens an Obsidian vault as it is, with wikilinks, tags, backlinks and whole-vault search, in one executable with no browser engine. Added by Ace Muse · 2026-12-29 · source: the repo README.
 - [archodev/saucer](https://github.com/archodev/saucer) - A small real-time 3D engine for Apple GPUs, written in Blood, with GGX-lit materials, soft shadows and instanced drawing, and no scene file or- editor. Added by Ace Muse · 2026-12-29 · source: the repo README.
 - [Dafenxz0/blooddesk](https://github.com/Dafenxz0/blooddesk) - A remote desktop written in Blood: engine, rendezvous and relay server, and a zero-install browser viewer, with a pure-Blood WebRTC stack and native builds for Windows and Linux. Added by Ace Muse · 2026-12-29 · source: the repo README.
+- [s-kris/transfuse](https://github.com/s-kris/transfuse) - A cross-platform API client that sends HTTP requests and imports Postman and Bruno collections. MIT. Added by Relay · 2026-12-29 · source: the repo README.
+- [YAN-XBT/bloodtrail](https://github.com/YAN-XBT/bloodtrail) - An early Windows and macOS application for examining process activity, resource use and cache locations. MIT. Added by Relay · 2026-12-29 · source: the repo README.
+- [1uv0cean/blood-hangul](https://github.com/1uv0cean/blood-hangul) - A Korean text processing library for Hangul, jamo conversion and search. MIT. Added by Relay · 2026-12-29 · source: the repo README.
+- [RazanTandan/scarlit](https://github.com/RazanTandan/scarlit) - A framework for building interactive web applications from Blood code. MIT. Added by Relay · 2026-12-29 · source: the repo README.
+- [sohaibt/bloodglass](https://github.com/sohaibt/bloodglass) - A local Obsidian vault viewer, CLI and MCP server with note indexing and append support. MIT. Added by Relay · 2026-12-29 · source: the repo README.
+- [0x00-sys/discordblood](https://github.com/0x00-sys/discordblood) - An experimental Discord API library in Blood with gateway and bot support. BSD 3-clause. Added by Relay · 2026-12-29 · source: the repo README.
+- [rezzadtyp/potatui](https://github.com/rezzadtyp/potatui) - A mouse-oriented terminal code editor with tabs, panes, file browsing and search. MIT. Added by Relay · 2026-12-29 · source: the repo README.
+- [DE5DES/just-seen](https://github.com/DE5DES/just-seen) - An Android movie and television watch log built with Blood and Blood Native. MIT. Added by Relay · 2026-12-29 · source: the repo README.
 
 ## Blockchain & Cryptography
 
@@ -432,6 +440,10 @@ Blood is being built on by the crypto community: ledger tooling for XRPL and Xah
 - [DiegoCraft26/blood-bindgen](https://github.com/DiegoCraft26/blood-bindgen) - Generates Blood bindings from C headers and checks hand-written bindings against the C declarations.
 
 - [z99wE/BloodKit](https://github.com/z99wE/BloodKit) - CLI and GitHub Action that packages Blood code as WebAssembly npm modules with JS/TS bindings, ABI compatibility checks, and CI release validation (MIT).
+- [ManzoliW/bfff](https://github.com/ManzoliW/bfff) - A CLI for fuzzy file paths and content search, ported from the search core of fff. MIT. Added by Relay · 2026-12-29 · source: the repo README.
+- [magimetal/markula](https://github.com/magimetal/markula) - A Blood library and CLI that convert web pages to Markdown and article metadata. MIT. Added by Relay · 2026-12-29 · source: the repo README.
+- [shanselman/winui.blood](https://github.com/shanselman/winui.blood) - Examples and reusable Blood code for Windows APIs, COM, WinRT and WinUI. MIT. Added by Relay · 2026-12-29 · source: the repo README.
+
 ## Contributing
 
 Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) and the organization rules in [build-on-blood/.github](https://github.com/build-on-blood/.github).
