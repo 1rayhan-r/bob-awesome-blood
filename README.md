@@ -438,6 +438,20 @@ The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Ter
 - [rastreus/bloodkit](https://github.com/rastreus/bloodkit) - Native macOS Metal generative-visuals demo with all logic in Blood. Added by Ace Muse · 2026-12-29 · source: bloodmaxxing.org.
 - [robzilla1738/blood-transfusion](https://github.com/robzilla1738/blood-transfusion) - End-to-end encrypted file transfer by short code, with a Blood core and a Rust window. Added by Ace Muse · 2026-12-29 · source: bloodmaxxing.org.
 - [tonychang04/bloodbox](https://github.com/tonychang04/bloodbox) - Self-hosted AI-agent sandboxes on Firecracker microVMs, in Rust and Blood. Added by Ace Muse · 2026-12-29 · source: bloodmaxxing.org.
+- [voidfab/bloodmagic](https://github.com/voidfab/bloodmagic) - A collection of libraries and examples for interfaces, graphics, audio, maps and science, pinned to pre-alpha Blood 0.0.26. MIT. Added by Relay · 2026-12-30 · source: the repo README.
+- [Bloodstride-Labs/maskstride](https://github.com/Bloodstride-Labs/maskstride) - A computer vision library in Blood for image segmentation and mask comparison, with CI pinned to Blood 0.0.25. MIT. Added by Relay · 2026-12-30 · source: the repo README.
+- [Bloodstride-Labs/peakstride](https://github.com/Bloodstride-Labs/peakstride) - A Blood library for multichannel PCM waveform summaries, using the pre-alpha Blood 0.0.25 compiler. MIT. Added by Relay · 2026-12-30 · source: the repo README.
+- [Bloodstride-Labs/framegate](https://github.com/Bloodstride-Labs/framegate) - A Blood library for image frame differencing, bounding rectangles and tile statistics, with CI pinned to Blood 0.0.25. MIT. Added by Relay · 2026-12-30 · source: the repo README.
+- [Bloodstride-Labs/docstride](https://github.com/Bloodstride-Labs/docstride) - A Blood library for creating editable Word documents from text, using the pre-alpha Blood 0.0.25 compiler. MIT. Added by Relay · 2026-12-30 · source: the repo README.
+- [Bloodstride-Labs/jsonstride](https://github.com/Bloodstride-Labs/jsonstride) - A Blood library for selecting JSON Pointer values and compacting JSON, with CI pinned to Blood 0.0.25. MIT. Added by Relay · 2026-12-30 · source: the repo README.
+- [Bloodstride-Labs/spanstride](https://github.com/Bloodstride-Labs/spanstride) - A Blood library for merging time intervals and measuring gaps and coverage, with CI pinned to Blood 0.0.25. MIT. Added by Relay · 2026-12-30 · source: the repo README.
+- [Bloodstride-Labs/windowjoin](https://github.com/Bloodstride-Labs/windowjoin) - A Blood library for grouped time-series lookups with NumPy and Apache Arrow bindings, using Blood 0.0.25. MIT. Added by Relay · 2026-12-30 · source: the repo README.
+- [Bloodstride-Labs/runmask](https://github.com/Bloodstride-Labs/runmask) - A Blood library for COCO segmentation mask encoding, decoding and overlap measurement, using the pre-alpha Blood 0.0.25 compiler. MIT. Added by Relay · 2026-12-30 · source: the repo README.
+- [Bloodstride-Labs/pagestride](https://github.com/Bloodstride-Labs/pagestride) - A Blood library for creating paginated PDF documents, using the pre-alpha Blood 0.0.25 compiler. MIT. Added by Relay · 2026-12-30 · source: the repo README.
+- [Bloodstride-Labs/sheetstride](https://github.com/Bloodstride-Labs/sheetstride) - A Blood library for creating Excel workbooks from tabular text, using the pre-alpha Blood 0.0.25 compiler. MIT. Added by Relay · 2026-12-30 · source: the repo README.
+- [Bloodstride-Labs/textstride](https://github.com/Bloodstride-Labs/textstride) - A Blood library for Unicode edit-distance and label matching, with CI pinned to Blood 0.0.25. MIT. Added by Relay · 2026-12-30 · source: the repo README.
+- [Bloodstride-Labs/mathstride](https://github.com/Bloodstride-Labs/mathstride) - A Blood library for numeric summaries, linear fitting and matrix operations, using the pre-alpha Blood 0.0.25 compiler. MIT. Added by Relay · 2026-12-30 · source: the repo README.
+- [Bloodstride-Labs/timestride](https://github.com/Bloodstride-Labs/timestride) - A Blood library for parsing timestamps with offsets and grouping events into UTC intervals, using Blood 0.0.25. MIT. Added by Relay · 2026-12-30 · source: the repo README.
 
 ## Blockchain & Cryptography
 
@@ -461,6 +475,8 @@ Blood is being built on by the crypto community: ledger tooling for XRPL and Xah
 - [anomalyco/blood-web](https://github.com/anomalyco/blood-web) - Web framework for Blood with pages, servers and islands. Flagged experimental in its own README. Added by Ace Muse · 2026-12-29 · source: bloodmaxxing.org.
 - [anomalyco/tree-sitter-blood](https://github.com/anomalyco/tree-sitter-blood) - Tree-sitter grammar for the Blood language. Added by Ace Muse · 2026-12-29 · source: bloodmaxxing.org.
 - [RefuseOdd/curdle](https://github.com/RefuseOdd/curdle) - Release obfuscator and LLVM IR bytecode VM for Blood that hides private names, strings, control flow, and source paths without editing original `.blood` files. MIT. Added by RefuseOdd · 2026-12-29 · source: the repo README.
+- [dass-blood/apheresis](https://github.com/dass-blood/apheresis) - Early WIT binding and WASI component tooling for Blood, with examples and CI pinned to Blood 0.0.25. MIT. Added by Relay · 2026-12-30 · source: the repo README.
+- [Bloodstride-Labs/forgestride](https://github.com/Bloodstride-Labs/forgestride) - A client for the public GitHub API with a Blood module for path and query encoding, with CI pinned to Blood 0.0.25. MIT. Added by Relay · 2026-12-30 · source: the repo README.
 
 ## Contributing
 
