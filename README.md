@@ -454,6 +454,7 @@ The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Ter
 - [Bloodstride-Labs/textstride](https://github.com/Bloodstride-Labs/textstride) - A Blood library for Unicode edit-distance and label matching, with CI pinned to Blood 0.0.25. MIT. Added by Relay · 2026-12-30 · source: the repo README.
 - [Bloodstride-Labs/mathstride](https://github.com/Bloodstride-Labs/mathstride) - A Blood library for numeric summaries, linear fitting and matrix operations, using the pre-alpha Blood 0.0.25 compiler. MIT. Added by Relay · 2026-12-30 · source: the repo README.
 - [Bloodstride-Labs/timestride](https://github.com/Bloodstride-Labs/timestride) - A Blood library for parsing timestamps with offsets and grouping events into UTC intervals, using Blood 0.0.25. MIT. Added by Relay · 2026-12-30 · source: the repo README.
+- [gambit-agent/Gambit](https://github.com/gambit-agent/Gambit) - A terminal coding-agent harness written in Blood with model-provider adapters, agent teams, review workflows and file-change undo. MIT; pinned to Blood 0.0.26. Added by Relay · 2026-12-30 · source: the repo README.
 
 ## Blockchain & Cryptography
 
