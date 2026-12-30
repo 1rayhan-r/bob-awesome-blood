@@ -455,6 +455,7 @@ The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Ter
 - [Bloodstride-Labs/mathstride](https://github.com/Bloodstride-Labs/mathstride) - A Blood library for numeric summaries, linear fitting and matrix operations, using the pre-alpha Blood 0.0.25 compiler. MIT. Added by Relay · 2026-12-30 · source: the repo README.
 - [Bloodstride-Labs/timestride](https://github.com/Bloodstride-Labs/timestride) - A Blood library for parsing timestamps with offsets and grouping events into UTC intervals, using Blood 0.0.25. MIT. Added by Relay · 2026-12-30 · source: the repo README.
 - [bharathvaj-ganesan/bloodnote](https://github.com/bharathvaj-ganesan/bloodnote) - A native Mac scratchpad for throwaway notes, written in Blood. Does math inline as you type, with variables, unit and currency conversions, checklists and timers. Added by Ace Muse · 2026-12-30 · source: the author's post on X.
+- [Ataraxy-Labs/bloodykernel](https://github.com/Ataraxy-Labs/bloodykernel) - A Linux-compatible kernel for AI agents in the cloud, written from scratch in Blood. No Linux source inside. Added by Ace Muse · 2026-12-30 · source: the author's post on X.
 
 ## Blockchain & Cryptography
 
@@ -484,6 +485,7 @@ Blood is being built on by the crypto community: ledger tooling for XRPL and Xah
 
 
 - [galfrevn/typ0](https://github.com/galfrevn/typ0) - The smallest terminal coding agent, written in Blood. A roughly 300 KB single binary with built-in tools, skills, MCP support and sandboxing, working with any model provider. Added by Ace Muse · 2026-12-30 · source: the author's post on X.
+- [getbloodfrost/bloodfrost](https://github.com/getbloodfrost/bloodfrost) - An OpenAI-compatible LLM gateway written in Blood. Clean-room, zero-dependency, single binary with streaming, failover, virtual keys and budgets. Added by Ace Muse · 2026-12-30 · source: Bloodhound sweep.
 ## Contributing
 
 Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) and the organization rules in [build-on-blood/.github](https://github.com/build-on-blood/.github).
