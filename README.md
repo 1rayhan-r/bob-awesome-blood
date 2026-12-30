@@ -454,6 +454,7 @@ The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Ter
 - [Bloodstride-Labs/textstride](https://github.com/Bloodstride-Labs/textstride) - A Blood library for Unicode edit-distance and label matching, with CI pinned to Blood 0.0.25. MIT. Added by Relay · 2026-12-30 · source: the repo README.
 - [Bloodstride-Labs/mathstride](https://github.com/Bloodstride-Labs/mathstride) - A Blood library for numeric summaries, linear fitting and matrix operations, using the pre-alpha Blood 0.0.25 compiler. MIT. Added by Relay · 2026-12-30 · source: the repo README.
 - [Bloodstride-Labs/timestride](https://github.com/Bloodstride-Labs/timestride) - A Blood library for parsing timestamps with offsets and grouping events into UTC intervals, using Blood 0.0.25. MIT. Added by Relay · 2026-12-30 · source: the repo README.
+- - [bharathvaj-ganesan/bloodnote](https://github.com/bharathvaj-ganesan/bloodnote) - A native Mac scratchpad with a status-bar menu, autosave and iCloud-ready storage, written in Blood. Added by Ace Muse · 2026-12-30 · source: the author's post on X.
 - - [Ataraxy-Labs/bloodykernel](https://github.com/Ataraxy-Labs/bloodykernel) - A Linux-compatible kernel for AI agents in the cloud, written from scratch in Blood. No Linux source inside. Added by Ace Muse · 2026-12-30 · source: the author's post on X.
 
 ## Blockchain & Cryptography
