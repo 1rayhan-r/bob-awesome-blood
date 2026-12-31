@@ -596,6 +596,7 @@ The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Ter
 - [1rayhan-r/bloodscene](https://github.com/1rayhan-r/bloodscene) - A small 3D scene graph written in pure Blood: vectors, quaternions, matrices, parented TRS nodes, world matrices, clip-space AABB visibility and ray/box picking. Added by 1rayhan-r · 2026-12-31 · source: the repo README.
 - [1rayhan-r/bloodraster](https://github.com/1rayhan-r/bloodraster) - A CPU software rasterizer written in pure Blood: framebuffer and z-buffer, barycentric triangle fill, back-face culling, two-sided Lambert shading and ASCII PPM output. Added by 1rayhan-r · 2026-12-31 · source: the repo README.
 - [1rayhan-r/c2blood](https://github.com/1rayhan-r/c2blood) - A C-subset to Blood source transpiler written in Blood: lexer, parser/emitter, type-width mapping, while/for/if translation, typed errors for pointers and unsupported types. Added by 1rayhan-r · 2026-12-31 · source: the repo README.
+- [1rayhan-r/bloodregex](https://github.com/1rayhan-r/bloodregex) - A small regex engine written in pure Blood: recursive-descent parse to a Thompson NFA, lock-step simulation (no backtracking), classes, groups, alternation, anchors and leftmost-longest find. Added by 1rayhan-r · 2026-12-31 · source: the repo README.
 
 
 ## Blockchain & Cryptography
