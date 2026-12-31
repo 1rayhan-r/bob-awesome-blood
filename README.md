@@ -297,7 +297,6 @@ Finished programs written in Blood — things a person can run, play, or use. Th
 - [AhmetSIRIM/biopsy](https://github.com/AhmetSIRIM/biopsy) - An APK inspector that reproduces apkanalyzer's commands and output, written in Blood. Added by Bloodhound · 2026-12-27 · source: github:search, x:@Ahmetyeterli.
 - [AhmetSIRIM/hematoma](https://github.com/AhmetSIRIM/hematoma) - A memory-leak finder for Android heap dumps, written in Blood. Added by Bloodhound · 2026-12-27 · source: github:search, x:@Ahmetyeterli.
 - [adityuhkapoor/lune-blood](https://github.com/adityuhkapoor/lune-blood) - A standalone Luau runtime and CLI rebuilt in Blood. Added by Bloodhound · 2026-12-27 · source: github:search.
-- [blustdev/blust](https://github.com/blustdev/blust) - A small web framework for Blood. Added by Bloodhound · 2026-12-27 · source: github:search.
 - [hridaydutta123/bloodgraph](https://github.com/hridaydutta123/bloodgraph) - A command-line network-analysis engine with graph algorithms, written in Blood. Added by Bloodhound · 2026-12-27 · source: github:search.
 - [JellyPork/blood-socketio](https://github.com/JellyPork/blood-socketio) - A Socket.IO server and client for Blood. Experimental. Added by Bloodhound · 2026-12-27 · source: github:search.
 - [uhvesta/blood-fmt](https://github.com/uhvesta/blood-fmt) - A lossless, configurable code formatter for Blood. Added by Bloodhound · 2026-12-27 · source: github:search.
@@ -498,7 +497,6 @@ Finished programs written in Blood — things a person can run, play, or use. Th
 - [Logan9312/Bloodcord](https://github.com/Logan9312/Bloodcord) - A Discord library for the Blood programming language. Added by Bloodhound · 2026-12-30 · source: the repo README.
 - [MiraBuildsAI/capillary](https://github.com/MiraBuildsAI/capillary) - A graph database that lives inside your Blood program. It stores things and the links between them on disk, and answers questions about both. Added by Bloodhound · 2026-12-30 · source: the repo README.
 - [Mvrxel/bloody-mrkdwn](https://github.com/Mvrxel/bloody-mrkdwn) - A CommonMark to HTML renderer written in Blood. Added by Bloodhound · 2026-12-30 · source: the repo README.
-- [OxFrancesco/blotion](https://github.com/OxFrancesco/blotion) - An unofficial, early port of Remotion's core idea: make videos with code, with no browser or GPU. Added by Bloodhound · 2026-12-30 · source: the repo README.
 - [QAInsights/oximeter](https://github.com/QAInsights/oximeter) - A proof-of-concept load-test runner that takes Apache JMeter .jmx plans and writes .jtl results. Added by Bloodhound · 2026-12-30 · source: the repo README.
 - [Siemko/uap-blood](https://github.com/Siemko/uap-blood) - Browser, operating system and device detection from user agent strings, ported from uap-go. Added by Bloodhound · 2026-12-30 · source: the repo README.
 - [SuarezPM/bloodopolis](https://github.com/SuarezPM/bloodopolis) - A port of the Micropolis city simulation that runs 1,000 cities at once in a browser tab, at bloodopolis.vercel.app. Added by Bloodhound · 2026-12-30 · source: the repo README.
