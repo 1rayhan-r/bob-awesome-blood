@@ -602,6 +602,7 @@ The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Ter
 - [1rayhan-r/bloodsemver](https://github.com/1rayhan-r/bloodsemver) - SemVer 2.0.0 for Blood: parse, print, precedence compare, and test versions against exact, comparison, caret, tilde, `*`, AND and `||` ranges. Added by 1rayhan-r · 2026-12-31 · source: the repo README.
 - [1rayhan-r/bloodurl](https://github.com/1rayhan-r/bloodurl) - RFC 3986 URL handling in Blood: parse, serialize, resolve references (section 5.2 algorithm, passes all 5.4 vectors), percent encode/decode. Added by 1rayhan-r · 2026-12-31 · source: the repo README.
 - [1rayhan-r/bloodxml](https://github.com/1rayhan-r/bloodxml) - A small XML parser, DOM and serializer written in pure Blood: elements, attributes, text, CDATA, comments, processing instructions, entities and numeric character references. Added by 1rayhan-r · 2026-12-31 · source: the repo README.
+- [1rayhan-r/bloodcolor](https://github.com/1rayhan-r/bloodcolor) - CSS-style colours and WCAG contrast written in pure Blood: parse #hex/rgb()/names, hex and rgb formatting, HSL conversion, relative luminance, contrast ratio, AA/AAA checks, mix/lighten/darken. Added by 1rayhan-r · 2026-12-31 · source: the repo README.
 
 
 ## Blockchain & Cryptography
