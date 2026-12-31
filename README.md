@@ -143,7 +143,7 @@ Finished programs written in Blood — things a person can run, play, or use. Th
 - [DevModee/Aeros-Panel-Blood](https://github.com/DevModee/Aeros-Panel-Blood) - A web panel built with Blood for managing Linux user services, following logs, and deploying Git revisions.
 - [saboorsarem/Blood-Office](https://github.com/saboorsarem/Blood-Office) - A native desktop office suite written in Blood with Writer, Calc, and Slides, real DOCX, XLSX, and PPTX files, and PDF export.
 - [PranshuBasak/Traylit](https://github.com/PranshuBasak/Traylit) - A Windows tray app written in Blood with sixty small image, video, audio, text and file tools.
-- [nodetool-ai/retake](https://github.com/nodetool-ai/retake) - A music studio written in Blood for composing songs in code, synthesizing instruments and vocals, and comparing edits during playback. Added by georgi · 2026-12-31 · source: repository README.
+- [nodetool-ai/retake](https://github.com/nodetool-ai/retake) - A music studio written in Blood for composing songs in code, synthesizing instruments and vocals, and comparing edits during playback (MIT). Added by georgi · 2026-12-31 · source: repository README.
 
 ## Projects built with Blood
 
