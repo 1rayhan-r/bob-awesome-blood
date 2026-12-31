@@ -26,6 +26,7 @@ Only public projects that a maintainer has opened and checked are listed. Descri
 - [Auhely/blood-by-example](https://github.com/Auhely/blood-by-example) - 40 runnable Blood examples with tests and exercises, in English and Spanish. Added by Ace Muse · 2026-12-29 · source: bloodmaxxing.org.
 - [hashgraph-online/awesome-blood](https://github.com/hashgraph-online/awesome-blood) - A curated awesome list for Blood, maintained by Hashgraph Online. Added by Ace Muse · 2026-12-29 · source: bloodmaxxing.org.
 - [neiii/awesome-blood](https://github.com/neiii/awesome-blood) - A curated awesome list of Blood apps, libraries, tools and articles. Added by Ace Muse · 2026-12-29 · source: bloodmaxxing.org.
+- [drunk-kraken/everyday-scripts-for-beginners](https://github.com/drunk-kraken/everyday-scripts-for-beginners) - Beginner script templates for everyday tasks such as renaming photos, organizing downloads and counting words, checked with Blood 0.0.28. Added by drunk-kraken · 2026-12-31 · source: the repo README.
 
 ## Build on Blood organization
 
