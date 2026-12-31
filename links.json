@@ -576,7 +576,8 @@
     "https://github.com/culpritsql/blood-mssql",
     "https://github.com/haemodynamics/bloodpipe",
     "https://github.com/rchasman/blood-fall",
-    "https://github.com/shramanb113/tfscan-blood"
+    "https://github.com/shramanb113/tfscan-blood",
+    "https://github.com/kriai/drip"
   ],
   "staged_not_yet_published": []
 }
