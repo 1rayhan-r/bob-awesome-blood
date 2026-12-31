@@ -615,6 +615,7 @@ Blood is being built on by the crypto community: ledger tooling for XRPL and Xah
 - [arihantbansal/blood-token](https://github.com/arihantbansal/blood-token) - Solana's token Transfer instruction, written in Blood. Added by Ace Muse · 2026-12-26 · source: ecosystem survey, verified firsthand.
 - [logres-io/blood-raft](https://github.com/logres-io/blood-raft) - Raft consensus for Blood: several servers keep the same log, and go on while a majority of them is up. Added by Ace Muse · 2026-12-26 · source: ecosystem survey, verified firsthand.
 - [psyb0t/blood-pqc](https://github.com/psyb0t/blood-pqc) - ML-KEM key encapsulation and ML-DSA signatures for Blood through OpenSSL 3.5, covering all three NIST parameter sets. MIT. Added by psyb0t · 2026-12-30 · source: the repo README.
+- [coinpaprika/dexpaprika-sdk-blood](https://github.com/coinpaprika/dexpaprika-sdk-blood) - The official Blood SDK for the DexPaprika API, covering pools, tokens, candles and live prices from decentralized exchanges. Added by donbagger · 2026-12-31 · source: the repo README.
 
 ## Tooling
 
