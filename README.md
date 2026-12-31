@@ -601,6 +601,7 @@ The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Ter
 - [1rayhan-r/bloodbigint](https://github.com/1rayhan-r/bloodbigint) - Arbitrary-precision signed integers written in pure Blood: exact add/sub/mul, binary long-division divmod, pow, gcd, comparisons and decimal string I/O. Added by 1rayhan-r · 2026-12-31 · source: the repo README.
 - [1rayhan-r/bloodsemver](https://github.com/1rayhan-r/bloodsemver) - SemVer 2.0.0 for Blood: parse, print, precedence compare, and test versions against exact, comparison, caret, tilde, `*`, AND and `||` ranges. Added by 1rayhan-r · 2026-12-31 · source: the repo README.
 - [1rayhan-r/bloodurl](https://github.com/1rayhan-r/bloodurl) - RFC 3986 URL handling in Blood: parse, serialize, resolve references (section 5.2 algorithm, passes all 5.4 vectors), percent encode/decode. Added by 1rayhan-r · 2026-12-31 · source: the repo README.
+- [1rayhan-r/bloodxml](https://github.com/1rayhan-r/bloodxml) - A small XML parser, DOM and serializer written in pure Blood: elements, attributes, text, CDATA, comments, processing instructions, entities and numeric character references. Added by 1rayhan-r · 2026-12-31 · source: the repo README.
 
 
 ## Blockchain & Cryptography
