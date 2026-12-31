@@ -593,6 +593,7 @@ The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Ter
 - [1rayhan-r/sandblood](https://github.com/1rayhan-r/sandblood) - A WebAssembly binary decoder written in pure Blood: a strict LEB128 reader plus type, import, function, export and code section decoding, tested against hand-built modules. Added by 1rayhan-r · 2026-12-31 · source: the repo README.
 - [1rayhan-r/bloodpolicy](https://github.com/1rayhan-r/bloodpolicy) - A capability policy engine written in pure Blood: allow/deny rule lines with glob matchers on agent, capability and path, deny-overrides, and an explanation naming the deciding rule. Added by 1rayhan-r · 2026-12-31 · source: the repo README.
 - [1rayhan-r/bloodmailer](https://github.com/1rayhan-r/bloodmailer) - An HTML email template engine written in pure Blood: escaped variable interpolation, list sections, nested sections and errors for unclosed tags. Added by 1rayhan-r · 2026-12-31 · source: the repo README.
+- [1rayhan-r/bloodscene](https://github.com/1rayhan-r/bloodscene) - A small 3D scene graph written in pure Blood: vectors, quaternions, matrices, parented TRS nodes, world matrices, clip-space AABB visibility and ray/box picking. Added by 1rayhan-r · 2026-12-31 · source: the repo README.
 
 
 ## Blockchain & Cryptography
