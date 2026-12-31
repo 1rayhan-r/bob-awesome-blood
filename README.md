@@ -639,6 +639,8 @@ Blood is being built on by the crypto community: ledger tooling for XRPL and Xah
 - [haemodynamics/bloodpipe](https://github.com/haemodynamics/bloodpipe) - An offline CLI written in Blood that reads Apache Spark event logs and reports where a run spent its time, with findings tied to Spark's own counters. Pre-release; builds from source. MIT. Added by joneslloyd · 2026-12-31 · source: the repo README.
 
 - [z99wE/BloodSugar](https://github.com/z99wE/BloodSugar) - Release tooling for Blood programs: one git tag cross-builds macOS, Linux and Windows and publishes to npm, Homebrew, Scoop and checksum-verified installers (MIT). Added by z99wE · 2026-12-31 · source: repo README.
+- [shramanb113/tfscan-blood](https://github.com/shramanb113/tfscan-blood) - Checkov-compatible scanner for AWS Terraform with 375 checks ported, kept off the network by its Blood capability list. Added by shramanb113 · 2026-12-31 · source: the repo README.
+
 ## Contributing
 
 Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) and the organization rules in [build-on-blood/.github](https://github.com/build-on-blood/.github).
