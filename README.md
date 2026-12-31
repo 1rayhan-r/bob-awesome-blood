@@ -137,10 +137,9 @@ The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Ter
 
 ## Applications
 
-- [zupolgec/bloodspanso](https://github.com/zupolgec/bloodspanso) - A macOS text expander with live snippet suggestions and a matching engine written in Blood. Added by zupolgec · 2026-12-31 · source: repository README.
-
 Finished programs written in Blood — things a person can run, play, or use. The showcase home for these is [blood-applications](https://github.com/build-on-blood/blood-applications).
 
+- [zupolgec/bloodspanso](https://github.com/zupolgec/bloodspanso) - A macOS text expander with live snippet suggestions and a matching engine written in Blood. Added by zupolgec · 2026-12-31 · source: repository README.
 - [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) - A headless browser written in Blood, with HTML and Markdown output, screenshots, and Playwright, Puppeteer, Selenium, and MCP interfaces. Added by Bloodhound · 2026-12-26 · source: bloodbuilds.com and an X post by @mynameisyahia.
 - [terramike/blood10do](https://github.com/terramike/blood10do) - A capability-jailed SNES emulator written in Blood, compiled to WebAssembly for a static page; bring your own ROM (the page never uploads it). MIT. Added by Ace Muse · 2026-12-28 · source: bloodgrimoire.com and the repo README.
 - [DevModee/Aeros-Panel-Blood](https://github.com/DevModee/Aeros-Panel-Blood) - A web panel built with Blood for managing Linux user services, following logs, and deploying Git revisions.
