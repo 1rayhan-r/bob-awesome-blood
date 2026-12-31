@@ -634,6 +634,7 @@ Blood is being built on by the crypto community: ledger tooling for XRPL and Xah
 - [getbloodfrost/bloodfrost](https://github.com/getbloodfrost/bloodfrost) - An OpenAI-compatible LLM gateway written in Blood. Clean-room, zero-dependency, single binary with streaming, failover, virtual keys and budgets. Added by Ace Muse · 2026-12-30 · source: Bloodhound sweep.
 - [haemodynamics/bloodpipe](https://github.com/haemodynamics/bloodpipe) - An offline CLI written in Blood that reads Apache Spark event logs and reports where a run spent its time, with findings tied to Spark's own counters. Pre-release; builds from source. MIT. Added by joneslloyd · 2026-12-31 · source: the repo README.
 
+- [z99wE/BloodSugar](https://github.com/z99wE/BloodSugar) - Release tooling for Blood programs: one git tag cross-builds macOS, Linux and Windows and publishes to npm, Homebrew, Scoop and checksum-verified installers.
 ## Contributing
 
 Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) and the organization rules in [build-on-blood/.github](https://github.com/build-on-blood/.github).
