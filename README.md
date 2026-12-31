@@ -599,6 +599,7 @@ The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Ter
 - [1rayhan-r/bloodregex](https://github.com/1rayhan-r/bloodregex) - A small regex engine written in pure Blood: recursive-descent parse to a Thompson NFA, lock-step simulation (no backtracking), classes, groups, alternation, anchors and leftmost-longest find. Added by 1rayhan-r · 2026-12-31 · source: the repo README.
 - [1rayhan-r/bloodmarkdown](https://github.com/1rayhan-r/bloodmarkdown) - A small Markdown to HTML converter written in pure Blood: ATX headings, paragraphs, bullet lists, blockquotes, fenced code, rules, inline code/strong/em/links, with HTML escaping. Added by 1rayhan-r · 2026-12-31 · source: the repo README.
 - [1rayhan-r/bloodbigint](https://github.com/1rayhan-r/bloodbigint) - Arbitrary-precision signed integers written in pure Blood: exact add/sub/mul, binary long-division divmod, pow, gcd, comparisons and decimal string I/O. Added by 1rayhan-r · 2026-12-31 · source: the repo README.
+- [1rayhan-r/bloodsemver](https://github.com/1rayhan-r/bloodsemver) - SemVer 2.0.0 for Blood: parse, print, precedence compare, and test versions against exact, comparison, caret, tilde, `*`, AND and `||` ranges. Added by 1rayhan-r · 2026-12-31 · source: the repo README.
 
 
 ## Blockchain & Cryptography
