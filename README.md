@@ -11,6 +11,7 @@ Only public projects that a maintainer has opened and checked are listed. Descri
 - [Language](#language)
 - [Build on Blood organization](#build-on-blood-organization)
 - [Blood Grimoire — Mike Mingucci (Terramike)](#blood-grimoire--mike-mingucci-terramike)
+- [Applications](#applications)
 - [Projects built with Blood](#projects-built-with-blood)
 - [Blockchain & Cryptography](#blockchain--cryptography)
 - [Tooling](#tooling)
@@ -133,13 +134,21 @@ The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Ter
 - [blood-grimoire/strangulate](https://github.com/blood-grimoire/strangulate) - A noisy or abusive source choked down to nothing.
 - [blood-grimoire/death-pact](https://github.com/blood-grimoire/death-pact) - A supervisor that spends a worker to restore the host.
 
+## Applications
+
+Finished programs written in Blood — things a person can run, play, or use. The showcase home for these is [blood-applications](https://github.com/build-on-blood/blood-applications).
+
+- [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) - A headless browser written in Blood, with HTML and Markdown output, screenshots, and Playwright, Puppeteer, Selenium, and MCP interfaces. Added by Bloodhound · 2026-12-26 · source: bloodbuilds.com and an X post by @mynameisyahia.
+- [terramike/blood10do](https://github.com/terramike/blood10do) - A capability-jailed SNES emulator written in Blood, compiled to WebAssembly for a static page; bring your own ROM (the page never uploads it). MIT. Added by Ace Muse · 2026-12-28 · source: bloodgrimoire.com and the repo README.
+- [DevModee/Aeros-Panel-Blood](https://github.com/DevModee/Aeros-Panel-Blood) - A web panel built with Blood for managing Linux user services, following logs, and deploying Git revisions.
+- [saboorsarem/Blood-Office](https://github.com/saboorsarem/Blood-Office) - A native desktop office suite written in Blood with Writer, Calc, and Slides, real DOCX, XLSX, and PPTX files, and PDF export.
+- [PranshuBasak/Traylit](https://github.com/PranshuBasak/Traylit) - A Windows tray app written in Blood with sixty small image, video, audio, text and file tools.
+
 ## Projects built with Blood
 
 - [lestercrafton/blood-route](https://github.com/lestercrafton/blood-route) - A Blood CLI and stdio MCP server for checking whether an agent can reuse a reviewed intent label before calling a model.
 - [vixhal-baraiya/microgpt-blood](https://github.com/vixhal-baraiya/microgpt-blood) - Training and inference of a small GPT in pure, dependency-free Blood.
-- [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) - A headless browser written in Blood, with HTML and Markdown output, screenshots, and Playwright, Puppeteer, Selenium, and MCP interfaces. Added by Bloodhound · 2026-12-26 · source: bloodbuilds.com and an X post by @mynameisyahia.
 - [raihankhan-rk/bloodwright](https://github.com/raihankhan-rk/bloodwright) - A Playwright-compatible browser automation layer for any CDP browser — Chrome, Chromium, Edge, Brave, or Blood Browser — with direct CDP, CLI, and MCP modes, JS/TS and Python packages, and an early native Blood driver. Apache-2.0; pre-alpha. Added by Ace Muse · 2026-12-28 · source: an X post by @raihankhan_rk.
-- [terramike/blood10do](https://github.com/terramike/blood10do) - A capability-jailed SNES emulator written in Blood, compiled to WebAssembly for a static page; bring your own ROM (the page never uploads it). MIT. Added by Ace Muse · 2026-12-28 · source: bloodgrimoire.com and the repo README.
 - [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) - A code-first film studio written in Blood that combines 3D modeling, path tracing, simulation, motion graphics, compositing, editing, and sound mixing. Added by Bloodhound · 2026-12-26 · source: the anomalyco organization and the govard108 awesome-blood list.
 - [anomalyco/switchblade](https://github.com/anomalyco/switchblade) - A native keyboard launcher for macOS, Windows and Linux written in Blood — press a key to open apps, find files, search the clipboard and get quick answers; the first GUI app Blood's creator dogfooded the language with, with a no-install browser demo. Added by Ace Muse · 2026-12-29 · source: the repo README.
 - [elberacasa/llama.blood](https://github.com/elberacasa/llama.blood) - A GGUF LLM inference engine written in Blood, with a native CLI and server and a WebAssembly build of its core. Added by Bloodhound · 2026-12-26 · source: GitHub topic blood-lang and config.blood/package.blood code search.
@@ -201,7 +210,6 @@ The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Ter
 - [Levi1Queda/blood-wayland](https://github.com/Levi1Queda/blood-wayland) - A Wayland SDK for Blood with an XML protocol scanner and typed client and server bindings. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
 - [Siyfion/coagula](https://github.com/Siyfion/coagula) - An API workbench written in Blood with a CLI and desktop GUI. Added by Bloodhound · 2026-12-26 · source: github:topic_created.
 - [hex248/BloodFin](https://github.com/hex248/BloodFin) - A native Jellyfin client for Linux, macOS, and Windows written in Blood. Added by Bloodhound · 2026-12-26 · source: awesome-blood:govard108.
-- [DevModee/Aeros-Panel-Blood](https://github.com/DevModee/Aeros-Panel-Blood) - A web panel built with Blood for managing Linux user services, following logs, and deploying Git revisions.
 - [Drdruide/manette](https://github.com/Drdruide/manette) - A macOS task manager written in Blood. Added by Bloodhound · 2026-12-26 · source: awesome-blood:govard108.
 - [GNTI-X/hema](https://github.com/GNTI-X/hema) - A native Blood and C99 video, whiteboard, and 3D media tool. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
 - [dyxushuai/agy-blood](https://github.com/dyxushuai/agy-blood) - A native Blood rewrite of the agy-dart Antigravity plugin with MCP servers and hooks. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed.
@@ -220,7 +228,6 @@ The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Ter
 - [ItIsCuthNotCup/bloodbag](https://github.com/ItIsCuthNotCup/bloodbag) - An agent skill and plugin that reconfigures coding agents to default to the Blood language and SHA-256-verified Blood CLI tools.
 - [ohernandezdev/pdfblood](https://github.com/ohernandezdev/pdfblood) - Reads, edits and fills PDFs from the command line or Python: Markdown with tables, CSV and JSON, merge, split, rotate, images and forms.
 
-- [saboorsarem/Blood-Office](https://github.com/saboorsarem/Blood-Office) - A native desktop office suite written in Blood with Writer, Calc, and Slides, real DOCX, XLSX, and PPTX files, and PDF export.
 - [tejasnafde/bloodsim](https://github.com/tejasnafde/bloodsim) - A deterministic fixed-step space flight simulation and snapshot codec written in Blood. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed (Run 2 overflow).
 - [vilmerfrost/bbrain](https://github.com/vilmerfrost/bbrain) - An offline local agent memory and codebase gap index written in Blood. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed (Run 2 overflow).
 - [vilmerfrost/bmerge](https://github.com/vilmerfrost/bmerge) - A speculative batch merge-train and poison-branch bisector written in Blood. Added by Bloodhound · 2026-12-26 · source: github:topic_pushed (Run 2 overflow).
@@ -376,7 +383,6 @@ The [Blood Grimoire](https://github.com/blood-grimoire) is Mike Mingucci's ([Ter
 - [drakestapleton/omega.blood](https://github.com/drakestapleton/omega.blood) - A compiler that targets Blood and compiles the blood.cpp engine for Apple Silicon. Added by Bloodhound · 2026-12-27 · source: Ace Muse Dec 27 brief.
 - [ShareX/ShareX-Blood](https://github.com/ShareX/ShareX-Blood) - Standalone ShareX tool binaries written in the Blood programming language. Added by Bloodhound · 2026-12-27 · source: x:@mcored.
 - [slashml/blood-web](https://github.com/slashml/blood-web) - A documentation server written in Blood that serves HTML and Markdown at the same URL based on the HTTP Accept header.
-- [PranshuBasak/Traylit](https://github.com/PranshuBasak/Traylit) - A Windows tray app written in Blood with sixty small image, video, audio, text and file tools.
 - [elcoosp/fibrine](https://github.com/elcoosp/fibrine) - CRDT library for Blood (LWW/MV registers, OR-Set, PN-counter, RGA and Fugue text, undo, Merkle range sync) whose merge laws are proven in-language. Added by elcoosp · 2026-12-28 · source: https://github.com/elcoosp/fibrine.
 - [elcoosp/trabecule](https://github.com/elcoosp/trabecule) - Approximate nearest-neighbour index in pure Blood: HNSW over BLAS distances, IVF/PQ, in-language graph invariants. Added by elcoosp · 2026-12-28 · source: https://github.com/elcoosp/trabecule.
 - [elcoosp/aorte](https://github.com/elcoosp/aorte) - CLI experience layer for Blood: man pages, shell completions, config provenance and a zero-allocation argv scanner. Added by elcoosp · 2026-12-28 · source: https://github.com/elcoosp/aorte.
