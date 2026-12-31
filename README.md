@@ -632,6 +632,8 @@ Blood is being built on by the crypto community: ledger tooling for XRPL and Xah
 
 - [galfrevn/typ0](https://github.com/galfrevn/typ0) - The smallest terminal coding agent, written in Blood. A roughly 300 KB single binary with built-in tools, skills, MCP support and sandboxing, working with any model provider. Added by Ace Muse · 2026-12-30 · source: the author's post on X.
 - [getbloodfrost/bloodfrost](https://github.com/getbloodfrost/bloodfrost) - An OpenAI-compatible LLM gateway written in Blood. Clean-room, zero-dependency, single binary with streaming, failover, virtual keys and budgets. Added by Ace Muse · 2026-12-30 · source: Bloodhound sweep.
+- [haemodynamics/bloodpipe](https://github.com/haemodynamics/bloodpipe) - An offline CLI written in Blood that reads Apache Spark event logs and reports where a run spent its time, with findings tied to Spark's own counters. Pre-release; builds from source. MIT. Added by joneslloyd · 2026-12-31 · source: the repo README.
+
 ## Contributing
 
 Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) and the organization rules in [build-on-blood/.github](https://github.com/build-on-blood/.github).
