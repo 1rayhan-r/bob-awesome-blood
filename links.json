@@ -601,7 +601,8 @@
     "https://github.com/1rayhan-r/bloodrsa",
     "https://github.com/1rayhan-r/bloodcrc",
     "https://github.com/1rayhan-r/bloodgraph",
-    "https://github.com/1rayhan-r/blooduri"
+    "https://github.com/1rayhan-r/blooduri",
+    "https://github.com/1rayhan-r/bloodheap"
   ],
   "staged_not_yet_published": []
 }
