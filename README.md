@@ -632,6 +632,7 @@ Finished programs written in Blood — things a person can run, play, or use. Th
 - [1rayhan-r/bloodlru](https://github.com/1rayhan-r/bloodlru) - Least-recently-used cache in pure Blood: string keys, i64 values, eviction, hit/miss/evicted stats, remove and MRU key snapshot. Added by 1rayhan-r · 2027-01-01 · source: the repo README.
 - [1rayhan-r/bloodtrie](https://github.com/1rayhan-r/bloodtrie) - Byte-wise prefix tree (trie) in pure Blood: insert, contains, starts_with, count_prefix, lexicographic words_with_prefix and delete. Added by 1rayhan-r · 2027-01-01 · source: the repo README.
 - [1rayhan-r/bloodpunycode](https://github.com/1rayhan-r/bloodpunycode) - Punycode (RFC 3492) in pure Blood: encode/decode UTF-8 strings, xn-- label and whole-domain to_ascii/from_ascii, with the standard vectors passing. Added by 1rayhan-r · 2027-01-01 · source: the repo README.
+- [1rayhan-r/bloodexpr](https://github.com/1rayhan-r/bloodexpr) - Arithmetic expression evaluator in pure Blood: recursive-descent parser with precedence, parentheses, right-associative power, variables, pi/e constants and builtins abs, sqrt, floor, round, min, max, pow. Added by 1rayhan-r · 2027-01-01 · source: the repo README.
 
 
 ## Blockchain & Cryptography
