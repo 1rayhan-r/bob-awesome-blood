@@ -626,6 +626,7 @@ Finished programs written in Blood — things a person can run, play, or use. Th
 - [1rayhan-r/bloodcolor](https://github.com/1rayhan-r/bloodcolor) - CSS-style colours and WCAG contrast written in pure Blood: parse #hex/rgb()/names, hex and rgb formatting, HSL conversion, relative luminance, contrast ratio, AA/AAA checks, mix/lighten/darken. MIT. Added by 1rayhan-r · 2026-12-30 · source: the repo README.
 - [1rayhan-r/bloodrsa](https://github.com/1rayhan-r/bloodrsa) - Textbook RSA written in pure Blood: modular exponentiation, extended-Euclid modular inverse, keypair from two primes, encrypt/decrypt, sign/verify over arbitrary-precision integers. MIT. Added by 1rayhan-r · 2027-01-01 · source: the repo README.
 - [1rayhan-r/bloodcrc](https://github.com/1rayhan-r/bloodcrc) - CRC-32, CRC-32C, CRC-16/CCITT-FALSE, Adler-32 and Fletcher-16 checksums in pure Blood (bitwise, no tables), with hex helpers. Added by 1rayhan-r · 2027-01-01 · source: the repo README.
+- [1rayhan-r/bloodgraph](https://github.com/1rayhan-r/bloodgraph) - Graph algorithms in pure Blood: adjacency-list graphs, BFS with paths, DFS preorder, Dijkstra, Kahn topological sort with cycle detection, connected components. Added by 1rayhan-r · 2027-01-01 · source: the repo README.
 
 
 ## Blockchain & Cryptography
