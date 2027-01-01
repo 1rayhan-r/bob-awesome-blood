@@ -635,6 +635,7 @@ Finished programs written in Blood — things a person can run, play, or use. Th
 - [1rayhan-r/bloodexpr](https://github.com/1rayhan-r/bloodexpr) - Arithmetic expression evaluator in pure Blood: recursive-descent parser with precedence, parentheses, right-associative power, variables, pi/e constants and builtins abs, sqrt, floor, round, min, max, pow. Added by 1rayhan-r · 2027-01-01 · source: the repo README.
 - [1rayhan-r/bloodbase32](https://github.com/1rayhan-r/bloodbase32) - RFC 4648 base32 and base32hex codec in pure Blood: padded/unpadded encode, case-insensitive canonical decode with strict padding and trailing-bit checks. Added by 1rayhan-r · 2027-01-01 · source: the repo README.
 - [1rayhan-r/bloodbencode](https://github.com/1rayhan-r/bloodbencode) - BitTorrent bencode in pure Blood: int/string/list/dict encoders with sorted keys, a strict canonical validator (no leading zeros, exact lengths, strictly ascending dict keys) and a top-level decoder. Added by 1rayhan-r · 2027-01-01 · source: the repo README.
+- [1rayhan-r/bloodlinalg](https://github.com/1rayhan-r/bloodlinalg) - Dense f64 matrix linear algebra in pure Blood: row-major matrices, add/sub/scale, matrix product, transpose, trace, determinant by LU with partial pivoting, inverse by Gauss-Jordan, integer powers. Added by 1rayhan-r · 2027-01-01 · source: the repo README.
 
 
 ## Blockchain & Cryptography

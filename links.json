@@ -608,7 +608,8 @@
     "https://github.com/1rayhan-r/bloodpunycode",
     "https://github.com/1rayhan-r/bloodexpr",
     "https://github.com/1rayhan-r/bloodbase32",
-    "https://github.com/1rayhan-r/bloodbencode"
+    "https://github.com/1rayhan-r/bloodbencode",
+    "https://github.com/1rayhan-r/bloodlinalg"
   ],
   "staged_not_yet_published": []
 }
