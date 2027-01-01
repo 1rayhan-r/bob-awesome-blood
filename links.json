@@ -604,7 +604,8 @@
     "https://github.com/1rayhan-r/blooduri",
     "https://github.com/1rayhan-r/bloodheap",
     "https://github.com/1rayhan-r/bloodlru",
-    "https://github.com/1rayhan-r/bloodtrie"
+    "https://github.com/1rayhan-r/bloodtrie",
+    "https://github.com/1rayhan-r/bloodpunycode"
   ],
   "staged_not_yet_published": []
 }
