@@ -630,6 +630,7 @@ Finished programs written in Blood — things a person can run, play, or use. Th
 - [1rayhan-r/blooduri](https://github.com/1rayhan-r/blooduri) - RFC 6570 URI Template expansion in pure Blood: all eight operators (none, +, #, ., /, ;, ?, &), prefix and explode modifiers, reserved vs simple percent-encoding, strings only. Added by 1rayhan-r · 2027-01-01 · source: the repo README.
 - [1rayhan-r/bloodheap](https://github.com/1rayhan-r/bloodheap) - Binary min-heap / priority queue in pure Blood: push/pop/peek, O(n) heapify, heapsort, k-largest and kth-largest selection. Added by 1rayhan-r · 2027-01-01 · source: the repo README.
 - [1rayhan-r/bloodlru](https://github.com/1rayhan-r/bloodlru) - Least-recently-used cache in pure Blood: string keys, i64 values, eviction, hit/miss/evicted stats, remove and MRU key snapshot. Added by 1rayhan-r · 2027-01-01 · source: the repo README.
+- [1rayhan-r/bloodtrie](https://github.com/1rayhan-r/bloodtrie) - Byte-wise prefix tree (trie) in pure Blood: insert, contains, starts_with, count_prefix, lexicographic words_with_prefix and delete. Added by 1rayhan-r · 2027-01-01 · source: the repo README.
 
 
 ## Blockchain & Cryptography

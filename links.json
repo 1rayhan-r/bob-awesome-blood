@@ -603,7 +603,8 @@
     "https://github.com/1rayhan-r/bloodgraph",
     "https://github.com/1rayhan-r/blooduri",
     "https://github.com/1rayhan-r/bloodheap",
-    "https://github.com/1rayhan-r/bloodlru"
+    "https://github.com/1rayhan-r/bloodlru",
+    "https://github.com/1rayhan-r/bloodtrie"
   ],
   "staged_not_yet_published": []
 }
