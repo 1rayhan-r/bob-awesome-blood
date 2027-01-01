@@ -610,7 +610,8 @@
     "https://github.com/1rayhan-r/bloodbase32",
     "https://github.com/1rayhan-r/bloodbencode",
     "https://github.com/1rayhan-r/bloodlinalg",
-    "https://github.com/1rayhan-r/bloodratelimit"
+    "https://github.com/1rayhan-r/bloodratelimit",
+    "https://github.com/1rayhan-r/blooddpll"
   ],
   "staged_not_yet_published": []
 }

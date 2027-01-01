@@ -637,6 +637,7 @@ Finished programs written in Blood — things a person can run, play, or use. Th
 - [1rayhan-r/bloodbencode](https://github.com/1rayhan-r/bloodbencode) - BitTorrent bencode in pure Blood: int/string/list/dict encoders with sorted keys, a strict canonical validator (no leading zeros, exact lengths, strictly ascending dict keys) and a top-level decoder. Added by 1rayhan-r · 2027-01-01 · source: the repo README.
 - [1rayhan-r/bloodlinalg](https://github.com/1rayhan-r/bloodlinalg) - Dense f64 matrix linear algebra in pure Blood: row-major matrices, add/sub/scale, matrix product, transpose, trace, determinant by LU with partial pivoting, inverse by Gauss-Jordan, integer powers. Added by 1rayhan-r · 2027-01-01 · source: the repo README.
 - [1rayhan-r/bloodratelimit](https://github.com/1rayhan-r/bloodratelimit) - Rate limiters in pure Blood: token bucket with burst capacity, refill rate, tokens_at and retry_after_ms; sliding-window counter with allow/count/retry helpers; caller-supplied millisecond time. Added by 1rayhan-r · 2027-01-01 · source: the repo README.
+- [1rayhan-r/blooddpll](https://github.com/1rayhan-r/blooddpll) - DPLL SAT solver in pure Blood: DIMACS CNF parser (comments, header, multi-line clauses), unit propagation, first-unassigned branching, sat/unsat with a model. Added by 1rayhan-r · 2027-01-01 · source: the repo README.
 
 
 ## Blockchain & Cryptography
