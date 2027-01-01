@@ -624,6 +624,7 @@ Finished programs written in Blood — things a person can run, play, or use. Th
 - [1rayhan-r/bloodurl](https://github.com/1rayhan-r/bloodurl) - RFC 3986 URL handling in Blood: parse, serialize, resolve references (section 5.2 algorithm, passes all 5.4 vectors), percent encode/decode. MIT. Added by 1rayhan-r · 2026-12-30 · source: the repo README.
 - [1rayhan-r/bloodxml](https://github.com/1rayhan-r/bloodxml) - A small XML parser, DOM and serializer written in pure Blood: elements, attributes, text, CDATA, comments, processing instructions, entities and numeric character references. MIT. Added by 1rayhan-r · 2026-12-30 · source: the repo README.
 - [1rayhan-r/bloodcolor](https://github.com/1rayhan-r/bloodcolor) - CSS-style colours and WCAG contrast written in pure Blood: parse #hex/rgb()/names, hex and rgb formatting, HSL conversion, relative luminance, contrast ratio, AA/AAA checks, mix/lighten/darken. MIT. Added by 1rayhan-r · 2026-12-30 · source: the repo README.
+- [1rayhan-r/bloodrsa](https://github.com/1rayhan-r/bloodrsa) - Textbook RSA written in pure Blood: modular exponentiation, extended-Euclid modular inverse, keypair from two primes, encrypt/decrypt, sign/verify over arbitrary-precision integers. MIT. Added by 1rayhan-r · 2027-01-01 · source: the repo README.
 
 
 ## Blockchain & Cryptography
